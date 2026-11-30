@@ -1,13 +1,13 @@
 ! Title: AdRule merged & deduped (ZengQT1125)
-! Version: 2026-11-29 09:31:46
-! Total count: 96196
+! Version: 2026-11-30 10:41:19
+! Total count: 96564
 ! Homepage: https://github.com/ZengQT1125/adrule
 ! Sources:
 !   abpmerge: https://raw.githubusercontent.com/damengzhu/abpmerge/refs/heads/main/abpmerge.txt
 ! Order: allow -> domain(high-consensus) -> path -> other -> regex -> cosmetic
 ! Note: 不截断，插件自行按条数限制截断；本文件只保证越好的规则越靠前
 
-! ===== @@ 例外规则(allow) (2032) =====
+! ===== @@ 例外规则(allow) (2033) =====
 @@video.m3u8
 @@/index.m3u8
 @@/video/m3u8
@@ -1678,6 +1678,7 @@
 @@||i2.bahamut.com.tw/JS/ad/animeLogo.js^$domain=ani.gamer.com.tw
 @@||kabumap.com/servlets/kabumap/html/common/img/ad/$~third-party
 @@||martinfowler.com/articles/asyncJS.css$stylesheet,~third-party
+@@||mssl.fwmrm.net/libs/adm/*/AdManager.js$script,domain=ruutu.fi
 @@||salfordonline.com/wp-content/plugins/wp_pro_ad_system/$script
 @@||sinaimg.cn/unipro/pub/suda_m_v629.js$domain=video.sina.com.cn
 @@||tq121.com.cn/j/ad/caoyu-min.js$domain=products.weather.com.cn
@@ -2041,7 +2042,7 @@
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=10play.com.au|247sports.com|24h.com.vn|3bmeteo.com|4gtv.tv|7plus.com.au|881903.com|9am.ro|a1.ro|aksam.com.tr|amc.com|ani.gamer.com.tw|animeflv.ru|antena3.ro|antenaplay.ro|api.screen9.com|appledaily.com|arkadium.com|asa3ah.com|atozmath.com|autocentrum.pl|autokult.pl|autorambler.ru|babygames.com|baltimoresun.com|bbc.com|bbcamerica.com|bestgames.com|bighero.io|biters.io|blastingnews.com|bloomberg.co.jp|bloomberg.com|boas.io|bsfuji.tv|bullet.town|cbc.ca|cbsnews.com|cbssports.com|cdn.htmlgames.com|cdn.witchhut.com|cdnvideo.me|chicagotribune.com|chili.com|chromecastappstips.com|ciudad.com.ar|classicreload.com|clickorlando.com|clipbucket.com|clipmyhorse.tv|cnet.com|coolgames.com|corrieredellosport.it|cosmopolitan.com|crosswordsolver.org|crunchyroll.com|cubuffs.com|cwseed.com|czxxx.org|dailystar.co.uk|delish.com|digitalspy.com|dingit.tv|distro.tv|ditchthecarbs.com|diziler.com|docbao.vn|doodlygames.me|doubtnut.com|dressupmix.com|drphil.com|einthusan.ca|einthusan.com|einthusan.tv|elahmad.com|elle.pl|embed-zattoo.com|embed.comicbook.com|esgentside.com|etonline.com|express.co.uk|facepunch.io|farfeshplus.com|filmweb.pl|fisp.io|flipboard.com|fotoblogia.pl|fptplay.vn|funimation.com|gadzetomania.pl|game.pointmall.rakuten.net|gamebox.gesoten.com|gamecocksonline.com|gamejolt.net|gamepix.com|games.gamesplaza.com|games.latimes.com|games.metro.us|games.metv.com|games.miamiherald.com|games.usatoday.com|games.word.tips|gameswf.com|gamezhero.com|gauchazh.clicrbs.com.br|gbnews.com|gentside.co.uk|gentside.com|gentside.com.br|gentside.de|geo.dailymotion.com|get.x-link.pl|givemesport.com|globoplay.globo.com|gmg-wjxt-prod.cdn.arcpublishing.com|gocolumbialions.com|goducks.com|goodmorningamerica.com|goodstream.uno|gospodari.com|gostanford.com|gousfbulls.com|greatdaygames.com|gsgazete.com|h5.4j.com|haber7.com|haberler.com|hackedarcadegames.com|hamaratabla.com|hamivideo.hinet.net|hanime.tv|hiddenobjectgames.com|howstuffworks.com|hqq.tv|html5.gamedistribution.com|humix.com|hungama.com|ignboards.com|iheart.com|ilmeteo.it|in.gr|independent.co.uk|insideedition.com|irctc.co.in|ittf.com|iz.ru|kanald.ro|kissanime.ac|kisscartoon.ac|kizi.com|klix.ba|knoxnews.com|kraloyun.com|ksl.com|laleggepertutti.it|lemino.docomo.ne.jp|lenta.ru|line.me|liner.hu|linetv.tw|litv.tv|livexlive.com|locipo.jp|loot.tv|m.timesofindia.com|maharashtratimes.com|manoramamax.com|mariogames.be|matchtv.ru|maxisciences.com|medyaradar.com|meilleurpronostic.fr|metacritic.com|minigame.aeriagames.jp|mirror.co.uk|missoulian.com|mlb.com|mobinozer.com|motorsport.tv|myspace.com|mytvsuper.com|nba.com|netd.com|nettavisen.no|newgames.com|news4jax.com|nextmedia.com|nova.cz|now.com|nowtv.com.tr|nrl.com|ntvspor.net|nuke.zone|nydailynews.com|oe24.at|ohmirevista.com|ohmymag.com|ohmymag.com.br|ohmymag.de|olympics.com|onlinemahjong.games|ottwow.com|paralympic.org|paramountplus.com|paroles2chansons.lemonde.fr|phonostar.de|pikes.io|play.joj.sk|play.nova.bg|player.abacast.net|player.earthtv.com|player.glomex.com|player.performgroup.com|player.pl|player.theplatform.com|playstore.pw|plex.tv|pluscdn.pl|pogo.com|pointmall.rakuten.co.jp|poki-gdn.com|popcorntv.it|popculture.com|primarygames.com|proper.io|pudelek.pl|radio.at|radio.de|radio.net|realmadrid.com|repubblica.it|repuls.io|romaniatv.net|rte.ie|rtl.arkadiumhosted.com|rtl.it|rumble.com|s.yimg.jp|sbs.com.au|scenelife.org|scrippsdigital.com|shahid.mbc.net|shares.enetres.net|smashers.io|sondakika.com|sonyliv.com|southpark.lat|southparkstudios.com|sportbox.ru|sportsbull.jp|sportsport.ba|spox.com|stack.com|startrek.com|stickgames.com|storyfire.com|success-games.net|supergames.com|swipeto.pl|synk-casualgames.com|tbs.co.jp|tdn.com|tenceretv.com|texastech.com|theticket.com|timesnownews.com|truvid.com|tubitv.com|tv-asahi.co.jp|tv.rakuten.co.jp|tvb.com|tver.jp|tvid.in|tvn.pl|tvn24.pl|tvp.info|tvp.pl|udn.com|ulifestyle.com.hk|ultimedia.com|umterps.com|univtec.com|uptostream.com|veedi.com|video.capital.it|video.deejay.it|video.foxbusiness.com|video.foxnews.com|video.gazzetta.it|video.lastampa.it|video.onnetwork.tv|video.tv-tokyo.co.jp|video.ufreegames.com|videonuz.ensonhaber.com|videotarget.pl|vidyome.com|vivo.sx|vizita.si|vlive.tv|vod.pl|voicetv.co.th|vtvgiaitri.vn|vvvvid.it|waaw.tv|watch.nba.com|wbal.com|weather.com|webdunia.com|wellgames.com|wetv.vip|wibc.com|wink.ru|wordgames.com|workandmoney.com|worldsurfleague.com|wowbiz.ro|wsj.com|wsls.com|wtk.pl|wuxiaworld.com|xda-developers.com|xxxdan.com|yad.com|yallo.tv|yandexcdn.com|yepi.com|ynet.co.il|zdnet.com|zee5.com|zeebiz.com|zoomtventertainment.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=100percentfedup.com|1069boys.net|10play.com.au|1cloudfile.com|1shorten.com|1shortlink.com|4movierulz.red|abdoutech.com|adnews.me|adnit.xyz|adsy.pw|aiimsneetshortnotes.com|ak.sv|ak4ar.*|ak4eg.*|akinator.com|akinator.mobi|akw-cdn1.link|akw.cam|akw.mov|akw.to|akwam.*|akwnet.top|allb.game-db.tw|alliptvlinks.com|amni8.com|anhdep24.com|anidraw.net|anime-king.com|animekuro.net|anlink.top|anycodings.com|apkmirror.com|arabseed.onl|arahdrive.com|arkadium.com|armypowerinfo.com|artoffocas.com|autofaucet.dutchycorp.space|avforums.com|axilesoft.com|b00.tw|batch-kun.com|battlecats-db.com|beatsnoop.com|beforeitsnews.com|bemiraculous.tk|bestnhl.com|bhugolinfo.com|blog.carstopia.net|blog.coinsvalue.net|blog.cookinguide.net|blog.freeoseocheck.com|blog.makeupguide.net|bloggingsathi.com|blogs.sapib.ca|boards.vinylcollective.com|boo.tw|bospedia.com|bowfile.com|breatheheavy.com|canadafreepress.com|chd4.com|cheersandgears.com|chromeactions.com|cimanow.cc|cmacapps.com|cnvids.com|codenova-center.web.app|codevn.net|comicallyincorrect.com|concomber.com|copyseeker.net|coursesghar.com|cpu-world.com|crazygames.com|cut-y.co|cut-y.net|cutty.app|cxissuegk.com|darkwiki.in|deblocker.merkulov.design|di.fm|dishy.co.ke|dl.ccbluex.net|dogeen.xyz|door2windows.com|download.mokeedev.com|downloads.descendant.me|drivedrama.com|dthforum.com|duit.cc|duplichecker.com|educationat.xyz|eg-akw.com|elbierzodigital.com|ero-teca.blogspot.com|espnv2.online|ethereumfaucet.info|exotictgirl.blogspot.com|fc-lc.com|fc.lc|ff14angler.com|filgoal.com|firstonetv.net|flash-firmware.blogspot.com|flash-guide.com|foodbusinessnews.net|forum.universegunz.net|fox.com|freebnbcoin.com|freeopenvpn.org|frendz4m.org|game.anymanager.io|gamersheroes.com|games.wkb.jp|gamingnews.live|gayvidsclub.com|getnada.com|ghostsnet.com|gknutshell.com|godstoryinfo.com|grammarist.com|gsmfirmware.net|hackedfreegames.com|health-and.me|html5.gamedistribution.com|htnovo.net|hulblog.com|humannootropicsindex.com|ifate.com|imagetotext.info|indokontraktor.com|investing.com|ipacrack.com|iptvbin.com|jarochos.net|jpopsingles.eu|keralatelecom.info|key-hub.eu|kiiw.icu|kisahdunia.com|kitguru.net|knowfacts.info|kresy.pl|lacoste.com|laksa19.github.io|laptrinhx.com|lascimmiapensa.com|laweducationinfo.com|leet365.cc|letocard.fr|litecoinfaucet.info|live.alexsportz.online|live.hitsports.bond|livehindustan.com|livemint.com|lolalytics.com|makeincomeinfo.com|mangallama.com|mawsueaa.com|mealcold.com|mediastinger.com|megagames.com|megaleech.us|metrolagu.cam|minijuegos.com|miuiku.com|mixrootmod.com|mobile-tracker-free.com|moviemakeronline.com|mr9soft.com|mshares.co|mta-resource.com|mufasi.ga|myfilmyzilla.com|navbharattimes.indiatimes.com|nazology.kusuguru.co.jp|newson.us|nguyenvanbao.com|nihongo-pro.com|nijimen.kusuguru.co.jp|note1s.com|o2.pl|oatuu.org|okdebrid.com|okmalayalam.com|omgmusik.com|orirom.com|paraphrasetool.com|password69.com|paste1s.com|paytroncoins.cf|pcreview.me|pes-patches.com|phoenixnewtimes.com|photopea.com|playstore.pw|poppamr.com|populist.press|populistpress.com|portmiamiwebcam.com|prepostseo.com|production-api.androidacy.com|protrumpnews.com|publicananker.com|pudelek.pl|puressh.net|ravenscans.com|real-sports.jp|receive-sms-online.info|rekidai-info.github.io|reviewstation.me|rezkozpatch.xyz|rivanimation.com|roaddir.com|rockmods.net|romfirmware.com|rsadnetworkinfo.com|rseducationinfo.com|rsfinanceinfo.com|rsgames.xyz|rshostinginfo.com|rsinsuranceinfo.com|rssoftwareinfo.com|rte.ie|rumahit.id|safbits.com|safelink.asia|sammobile.com|satdl.com|savemoneyinfo.com|sekilastekno.com|seminarstopics.com|shahee4u.cam|shahid4u.charity|shed4u.cam|shellshock.io|shi4u.cam|shortenlink.vip|shrink.world|simsdom.com|sivadictionaries.com|slideplayer.com|smallseotools.com|sms-receive.net|smsget.net|smsonline.cloud|so-magazyn.pl|soisk.pl|sportnews.to|sportskeeda.com|stockstracker.com|streetdir.com|subtitle.one|sudokugame.org|supreme-gamers.com|sydroid.co|t2bot.ru|tampermonkey.net|tatangga.com|taufiqhdyt.com|techedubyte.com|techkeshri.com|technorozen.com|teemo.gg|texteditor.nsspot.net|thefreedictionary.com|thegatewaypundit.com|thelibertydaily.com|themodellingnews.com|thepalmierireport.com|thepatriotjournal.com|thepoke.co.uk|thewebflash.com|thizissam.in|toyoheadquarters.com|traffic1s.com|tutcourse.com|tuxnews.it|udemydownload.com|unlimitdownloads.com|up-4ever.com|updato.com|uploadbank.com|uploadrar.com|veev.to|vichitrainfo.com|videogamesblogger.com|viralmods.net|vknsorgula.net|vladan.fr|welovetrump.com|wgod.co|wooseotools.com|workproductivityinfo.com|worldaffairinfo.com|wowtoken.info|wp.pl|wpshare.net|writerscafe.org|www.up-4.net|xn--mgba7fjn.*|xpassed.me|yoshare.net|zefoy.com
 
-! ===== 域名级规则(domain) (64024) =====
+! ===== 域名级规则(domain) (64391) =====
 ||51.la^
 ||ad.gt^
 ||m2.ai^
@@ -3484,6 +3485,7 @@
 ||pllah.com^
 ||plmn5.com^
 ||plrjs.org^
+||plsrp.com^
 ||pmzer.com^
 ||pogwua.cn^
 ||pomxd.com^
@@ -7873,6 +7875,7 @@
 ||onespot.com^
 ||onlidex.com^
 ||ootyx24.com^
+||opdruqoh.in^
 ||opendsp.vip^
 ||opinicl.com^
 ||opjnbmk.com^
@@ -8212,6 +8215,7 @@
 ||tajs.qq.com^
 ||taoyao.tech^
 ||tapioni.com^
+||tarqivo.com^
 ||tatoggma.in^
 ||tazlo.cloud^
 ||tcmxmlu.com^
@@ -8464,6 +8468,7 @@
 ||xhupcewu.in^
 ||xhxtdjx.com^
 ||xhydzoav.in^
+||xhymitti.in^
 ||xihqafom.in^
 ||xitongku.cc^
 ||xivkubru.in^
@@ -9017,6 +9022,7 @@
 ||amselvex.com^
 ||an.yandex.ru^
 ||anlxwagwa.in^
+||anmorqach.in^
 ||ansuksar.com^
 ||ao1jtlos.xyz^
 ||aornkmae.com^
@@ -9143,6 +9149,7 @@
 ||billilia.com^
 ||billypub.com^
 ||bin-tds.site^
+||biomanos.org^
 ||bisonads.com^
 ||bitbeat7.com^
 ||bizosama.com^
@@ -10177,6 +10184,7 @@
 ||needeevo.xyz^
 ||needleaf.com^
 ||neladyhe.com^
+||nelvoroq.com^
 ||nerangee.com^
 ||nereserv.com^
 ||newmytrp.com^
@@ -10745,6 +10753,7 @@
 ||t7x22m7c.com^
 ||tabcarts.com^
 ||taginova.xyz^
+||tailpuya.com^
 ||tbl258ym4.cc^
 ||tcufahfu.com^
 ||tcyudzjp.com^
@@ -10865,6 +10874,7 @@
 ||ujpcgbe9.xyz^
 ||ukaglktn.com^
 ||ulkoxbra.com^
+||um2oigsy.xyz^
 ||umebella.com^
 ||umexalim.com^
 ||un.ubaike.cn^
@@ -11329,6 +11339,7 @@
 ||19dkfu1wg.com^
 ||1a7pxa2r7.com^
 ||1adi9wenq.com^
+||1boicxhlf.com^
 ||1bsb5sic0.com^
 ||1chtx8re2.com^
 ||1cimslrk3.com^
@@ -11457,6 +11468,7 @@
 ||4d45i6p0g.com^
 ||4d9f09z8c.com^
 ||4eyn3s9wj.com^
+||4f1z98lfk.com^
 ||4fd0jlybx.com^
 ||4hfm8gfow.com^
 ||4i2q0y9wv.com^
@@ -11590,6 +11602,7 @@
 ||7jqi6um1g.com^
 ||7k4c36c1r.com^
 ||7klc3u75r.com^
+||7kyqz7yew.com^
 ||7lavkpncj.com^
 ||7lyonline.com^
 ||7mus3aqqv.com^
@@ -11641,6 +11654,7 @@
 ||8zovisffy.com^
 ||90tsdpml6.com^
 ||9112rj8wo.com^
+||956uhpwsk.com^
 ||95d684gnf.com^
 ||95ktftpt6.com^
 ||9613gwqee.com^
@@ -11693,6 +11707,7 @@
 ||a78lx5fbd.com^
 ||a85t9mxnj.com^
 ||a8ougj16a.com^
+||a9i8pbrx1.com^
 ||aa2hzrmu9.com^
 ||aa3zx8wko.top^
 ||aa4jq9non.com^
@@ -11746,6 +11761,7 @@
 ||adclickad.com^
 ||addroplet.com^
 ||adforcast.com^
+||adfractal.com^
 ||adgebra.co.in^
 ||adhealers.com^
 ||adhub.digital^
@@ -11859,6 +11875,7 @@
 ||aliasfoot.com^
 ||alictibet.com^
 ||alinpay.store^
+||aliverock.pro^
 ||aliyunapi.org^
 ||allenmare.com^
 ||allstat-pp.ru^
@@ -11959,6 +11976,7 @@
 ||ba5la9ccq.com^
 ||babbitafd.com^
 ||babqhlapt.com^
+||babulssox.com^
 ||backupcat.com^
 ||baconbags.com^
 ||badgeboat.com^
@@ -13360,6 +13378,7 @@
 ||lkpda6xuy.com^
 ||lkpseyc3d.com^
 ||ll.hudong.com^
+||llc9tfy4r.com^
 ||lle6t62id.com^
 ||lliefkzyf.com^
 ||lm1.tuliu.com^
@@ -13695,6 +13714,7 @@
 ||oczeilqyw.com^
 ||oddsserve.com^
 ||odnaknopka.ru^
+||odnocdhhyt.in^
 ||odzfjvbsd.com^
 ||oe9s24wy9.com^
 ||offershub.net^
@@ -14325,6 +14345,7 @@
 ||soggeddui.cfd^
 ||sogropidy.com^
 ||soillilac.com^
+||solidhill.pro^
 ||solvebots.com^
 ||sombersea.com^
 ||sonsethel.com^
@@ -15102,6 +15123,7 @@
 ||zg.mmyuer.com^
 ||zgqsc3shr.com^
 ||zh4qnnf63.com^
+||zh8h597h9.com^
 ||zhangchi.work^
 ||zhangyumo.top^
 ||zhanzhang.net^
@@ -15752,6 +15774,7 @@
 ||57fe705a09.com^
 ||57l2ng6r91.com^
 ||588376732a.com^
+||58nr3b795t.com^
 ||594844ca4b.com^
 ||59d4336924.com^
 ||59ufs4hof5.com^
@@ -15931,6 +15954,7 @@
 ||71df446534.com^
 ||7246ae5b07.com^
 ||724969cf37.com^
+||72935d1104.com^
 ||72a490562a.com^
 ||72a5af4969.com^
 ||72d8ejvmha.com^
@@ -16372,6 +16396,7 @@
 ||affordpeat.com^
 ||afnnpycuwoh.in^
 ||afqxmyankob.in^
+||afvcmanmewu.in^
 ||agdbaltzyo.com^
 ||agletssneb.com^
 ||agonyshark.com^
@@ -16429,6 +16454,7 @@
 ||amtropiusr.com^
 ||amusedaster.me^
 ||amuseddish.com^
+||amusedlamp.com^
 ||analogydid.com^
 ||analy.tuniu.cn^
 ||ancientact.com^
@@ -16489,6 +16515,7 @@
 ||avhtaapxml.com^
 ||avqb7vrufi.com^
 ||awarealley.com^
+||awareroad.info^
 ||awberaurir.com^
 ||awecrptjmp.com^
 ||awej1m7rwu.com^
@@ -16933,6 +16960,7 @@
 ||charysicer.com^
 ||cheeryburn.pro^
 ||cheetieaha.com^
+||chegopape.rest^
 ||chesscolor.com^
 ||chesscrowd.com^
 ||chessquery.com^
@@ -17531,6 +17559,7 @@
 ||fearverify.com^
 ||fedkerslam.com^
 ||feebeduins.com^
+||feebhumour.cfd^
 ||feed.baidu.com^
 ||feelwarmth.com^
 ||feilbeclaw.com^
@@ -17808,6 +17837,7 @@
 ||halxkyhulju.in^
 ||handsabdal.com^
 ||handyfield.com^
+||handykayak.com^
 ||handyonion.com^
 ||hanojdofxaw.in^
 ||hanseazido.com^
@@ -17818,6 +17848,7 @@
 ||harmfulnow.com^
 ||harshplant.com^
 ||harshraise.com^
+||hashcounts.com^
 ||hasseltill.cfd^
 ||hasteninto.com^
 ||hatchway14.com^
@@ -18539,6 +18570,7 @@
 ||mtu.hlkcowp.cn^
 ||mudguard68.com^
 ||mukkoiigam.com^
+||mulgaknees.com^
 ||multiple46.top^
 ||multisetup.pro^
 ||mushywaste.com^
@@ -18599,6 +18631,7 @@
 ||newsuggest.com^
 ||nexium33bv.com^
 ||nexusbloom.xyz^
+||nfohuqcivpi.in^
 ||nfrvficeao.com^
 ||ng2y405w3y.com^
 ||ngcufsbnyq.com^
@@ -18769,6 +18802,7 @@
 ||oorydeign.rest^
 ||oot59rxrwm.com^
 ||op1z5h5171.com^
+||operator65.com^
 ||operetta17.com^
 ||opev2lhm7h.com^
 ||opg4g472vl.com^
@@ -19133,6 +19167,7 @@
 ||r1owcxiy50.com^
 ||r30vhf31sv.com^
 ||r3nvrr4uzh.com^
+||r3qyp7j9t4.com^
 ||r40xff8q48.com^
 ||r44r4l5na1.com^
 ||r4uws5iu3g.com^
@@ -19182,6 +19217,7 @@
 ||rev-stripe.com^
 ||revcontent.com^
 ||rfeablduda.com^
+||rfi50ystf0.com^
 ||rg338ne0rt.com^
 ||rgoxcknehm.com^
 ||rgzxscibgg.com^
@@ -19200,6 +19236,7 @@
 ||rio9s1zdpd.com^
 ||ripe-heart.com^
 ||riptgxsype.com^
+||risqugirsh.com^
 ||rj0hrgrbeo.com^
 ||rkgwzfwjgk.com^
 ||rkjmhv2lvh.com^
@@ -19577,6 +19614,7 @@
 ||tellvisual.com^
 ||tendertest.com^
 ||teniacites.com^
+||teralakism.com^
 ||termonvint.com^
 ||termskinch.com^
 ||testedcarp.pro^
@@ -19600,6 +19638,7 @@
 ||thresher30.com^
 ||throughlnk.com^
 ||tiandesign.top^
+||tibjwishrj.icu^
 ||ticketaunt.com^
 ||ticklesign.com^
 ||tidymitten.com^
@@ -19715,6 +19754,7 @@
 ||u1aczgx9so.com^
 ||u39q45jzoj.com^
 ||u4q3l5ksmw.com^
+||u5s5.com^$popup
 ||u67qpnaexu.com^
 ||u6uy9lzdcj.com^
 ||u6xpn4qn5b.com^
@@ -19769,6 +19809,7 @@
 ||unnearyard.com^
 ||unqm8c9dfk.com^
 ||unropegaud.com^
+||unsicksitu.com^
 ||untidyrice.com^
 ||untimburra.com^
 ||unvestgary.com^
@@ -20575,6 +20616,7 @@
 ||alengthmoho.cfd^
 ||alexanbelen.com^
 ||alibisboast.com^
+||aliveclock.info^
 ||aliveprompt.com^
 ||aljoxrnwaatx.in^
 ||alleliteads.com^
@@ -20582,6 +20624,7 @@
 ||almosesnick.com^
 ||almostsugar.com^
 ||alogiansear.com^
+||alpacaearth.org^
 ||alpineactor.com^
 ||alrlqhhhinp.com^
 ||altunsheria.com^
@@ -20605,6 +20648,7 @@
 ||amongstmask.com^
 ||amoralstern.com^
 ||amoretvisor.com^
+||amorinienos.com^
 ||amovedleese.cfd^
 ||amphitqakalf.in^
 ||amtrakcitee.com^
@@ -20679,6 +20723,7 @@
 ||ashow.pcpop.com^
 ||ashturfchap.com^
 ||askdomainad.com^
+||aspenzenith.com^
 ||asperencium.com^
 ||aspiringtoy.com^
 ||asqdfuhwian.com^
@@ -20935,8 +20980,10 @@
 ||canganzimbi.com^
 ||caperedlevi.com^
 ||career-mesh.com^
+||caringalloy.com^
 ||caringdonut.com^
 ||caringfinch.com^
+||caringmango.pro^
 ||caringshake.com^
 ||cartelsalsa.com^
 ||casalemedia.com^
@@ -20959,6 +21006,7 @@
 ||cdgfa.ifeng.com^
 ||cdn.007moms.com^
 ||cdn.biff.travel^
+||cdn.gff.network^
 ||cdn.kelpo.cloud^
 ||cdn.ktbch.cloud^
 ||cdn.optmn.cloud^
@@ -21053,6 +21101,7 @@
 ||cobbinbakie.com^
 ||cocottekari.com^
 ||codeonclick.com^
+||cogwayskerb.com^
 ||cogxnkfudgi.com^
 ||cokedpariti.com^
 ||cokeyreseek.cfd^
@@ -21126,6 +21175,7 @@
 ||crownzodiac.com^
 ||crrdvinuhkl.com^
 ||crtracklink.com^
+||crtsovicyst.com^
 ||cruetyvraic.com^
 ||crumengoldy.com^
 ||crunkdemur.rest^
@@ -21758,6 +21808,7 @@
 ||herpassages.com^
 ||hethsminter.com^
 ||heuristic95.top^
+||heypensalps.com^
 ||hgqxhkinsvf.com^
 ||hh.jiankang.com^
 ||hicuci2f9bd.net^
@@ -21912,6 +21963,7 @@
 ||jasmingnars.com^
 ||java8.xyz^$popup
 ||javyvkzwwsf.com^
+||jazzespaean.cfd^
 ||jazzstadium.com^
 ||jdhomjovhku.com^
 ||jdhyabmbldp.com^
@@ -22019,6 +22071,7 @@
 ||kugeshuffle.com^
 ||ky595images.com^
 ||labibu229dc.dev^
+||laconictuth.cfd^
 ||lameletters.com^
 ||lamentmungy.com^
 ||landlordspy.com^
@@ -22129,6 +22182,7 @@
 ||magiczenith.com^
 ||mail.kguapp.com^
 ||makesimpact.com^
+||malmziodpkto.in^
 ||malthahooye.com^
 ||mammothflow.pro^
 ||managedpush.com^
@@ -22358,6 +22412,7 @@
 ||niuk12031gi.com^
 ||nizarstream.xyz^
 ||nn125.com^$popup
+||nobleblouse.com^
 ||noblecables.com^
 ||noblefellow.com^
 ||noisy-anger.com^
@@ -22460,6 +22515,7 @@
 ||osrdtuokrcaw.in^
 ||oswincvpxrs.com^
 ||otglrpaceef.com^
+||othinensile.cfd^
 ||otieu.com^$popup
 ||otnolatrnup.com^
 ||otqrunduqtcu.in^
@@ -22675,6 +22731,7 @@
 ||questionate.com^
 ||quickclover.com^
 ||quicklyedit.com^
+||quietnight.info^
 ||quirkybliss.com^
 ||quirkysugar.com^
 ||quitcertify.com^
@@ -22835,6 +22892,7 @@
 ||sanescatula.cfd^
 ||sansyettusk.com^
 ||sanynouncem.org^
+||sapotatruth.com^
 ||saqabncwoomw.in^
 ||saqtuwrryaft.in^
 ||sarumrumen.qpon^
@@ -22992,6 +23050,7 @@
 ||soggysponge.com^
 ||soilcontent.com^
 ||solicitor44.com^
+||solidkettle.com^
 ||solitaire47.com^
 ||solitaire50.top^
 ||soloedscape.com^
@@ -23094,6 +23153,7 @@
 ||strictmajor.pro^
 ||strictneap.rest^
 ||stringent19.com^
+||strongpasta.com^
 ||stroystithe.com^
 ||studsbaniva.cfd^
 ||stupidlight.pro^
@@ -23107,6 +23167,7 @@
 ||sudsgnarly.qpon^
 ||suetyslimed.com^
 ||sugar.zhihu.com^
+||sugarchurch.com^
 ||suggilzanza.com^
 ||suitcase890.top^
 ||sunflower27.com^
@@ -23696,6 +23757,7 @@
 ||yy4480qpgyy.com^
 ||yzkkdkybulv.com^
 ||z.tudouxy01.com^
+||zadopqzajrah.in^
 ||zafossbwimwu.in^
 ||zairesfills.cfd^
 ||zaktucdkuvw.com^
@@ -23892,6 +23954,7 @@
 ||aftrk1.com^$popup
 ||aftrk3.com^$popup
 ||agatarainpro.com^
+||agateisland.mobi^
 ||agencytroops.com^
 ||agjrfocatndh.com^
 ||agl001.bid^$popup
@@ -24217,6 +24280,7 @@
 ||breadbalance.com^
 ||breezybamboo.com^
 ||breezybright.com^
+||breezyrabbit.com^
 ||brevityfurs.rest^
 ||brewingeasel.com^
 ||bridlearctic.com^
@@ -24341,6 +24405,7 @@
 ||cauldronfest.com^
 ||causflivver.cyou^
 ||cc.xiaodapei.com^
+||cckwyashiro.cyou^
 ||ccwsringers.cyou^
 ||cdefgglpeiux.com^
 ||cdn.anyshare.icu^
@@ -24352,6 +24417,7 @@
 ||celeritascdn.com^
 ||cellarverus.cyou^
 ||centumshough.com^
+||ceragoicing.cyou^
 ||ceryldelaine.com^
 ||cestibegster.com^
 ||chaberserow.qpon^
@@ -24852,6 +24918,7 @@
 ||fardobruited.cfd^
 ||farflunglong.pro^
 ||farsegoalie.cyou^
+||fashercephas.com^
 ||fastenfather.com^
 ||fastnativead.com^
 ||fatal-police.pro^
@@ -25180,6 +25247,7 @@
 ||helpfulmusic.biz^
 ||helvellreest.com^
 ||hemineedunks.com^
+||hemodiasansi.cfd^
 ||hemylmepsmnq.com^
 ||heptix.net^$popup
 ||herryimmixed.com^
@@ -25313,6 +25381,7 @@
 ||informalbook.com^
 ||ingangupbelt.com^
 ||ingenudevide.com^
+||inglunecked.cyou^
 ||inherefullom.com^
 ||inigocorral.rest^
 ||initlording.cyou^
@@ -25552,6 +25621,7 @@
 ||leudvisitor.qpon^
 ||level.18huhu.com^
 ||leveropacous.com^
+||lewdstummel.rest^
 ||lfepmnrxmrnd.com^
 ||lgqtazntjylp.com^
 ||lhefuynykwed.com^
@@ -25631,6 +25701,7 @@
 ||ltnaxdqunknb.com^
 ||luciankybele.com^
 ||luggedzabeta.com^
+||lullscomarca.com^
 ||lumberamount.com^
 ||lustersdylan.cfd^
 ||lvbviraopkjr.com^
@@ -25658,6 +25729,7 @@
 ||mainexclkdir.com^
 ||majoracynara.com^
 ||majorashoful.com^
+||makahsutten.rest^
 ||makeovertool.com^
 ||makeuppillow.com^
 ||malkitekoft.qpon^
@@ -25851,6 +25923,7 @@
 ||neglectsquad.com^
 ||negliglesson.com^
 ||nejdinodated.cfd^
+||nelsonsbubby.com^
 ||nemppa.com^$popup
 ||nervous-hell.pro^
 ||nervous-tell.com^
@@ -26076,6 +26149,7 @@
 ||pernyicorer.qpon^
 ||pertishlhota.com^
 ||petendereruk.com^
+||petriegourds.cfd^
 ||petrierehaul.com^
 ||pevqdzwyiqkj.com^
 ||pf34zdjoeycr.com^
@@ -26342,6 +26416,7 @@
 ||rebecsunbarb.com^
 ||rebootrewire.com^
 ||rebotepierre.com^
+||rebounddices.com^
 ||rebudpotboy.cyou^
 ||rebutvarment.com^
 ||recenturopod.com^
@@ -26505,6 +26580,7 @@
 ||sanatorium73.top^
 ||sanejudgment.pro^
 ||sanestruggle.com^
+||sanyasisidle.com^
 ||sappedbebled.com^
 ||saveunstable.com^
 ||savoryorange.com^
@@ -26522,6 +26598,7 @@
 ||screartincal.com^
 ||scrimshinoid.com^
 ||sculksmaists.com^
+||scullediwis.rest^
 ||sda.seksohub.com^
 ||sdefddqzjtfz.com^
 ||sealthatleak.com^
@@ -26605,6 +26682,7 @@
 ||silentwrench.com^
 ||siletzsticta.cfd^
 ||silklanguish.com^
+||silkychiefty.cfd^
 ||silver-thing.pro^
 ||similarity98.com^
 ||simplejsmenu.com^
@@ -26694,6 +26772,7 @@
 ||songtopbrand.com^
 ||sonnetmimsey.com^
 ||sookypapoula.com^
+||soorkybrock.rest^
 ||sootoarathus.net^
 ||soresidewalk.com^
 ||soresripieno.com^
@@ -27113,6 +27192,7 @@
 ||upbeatnature.com^
 ||upbeatspring.com^
 ||upboresoutar.com^
+||upbornepacks.cfd^
 ||updosflusher.cfd^
 ||upeyganbolar.cfd^
 ||upfleeacraze.com^
@@ -27345,6 +27425,7 @@
 ||yads.yahoo.co.jp^
 ||yangtaotatar.cfd^
 ||yapoksoncer.cyou^
+||yardernooked.com^
 ||yauponbotone.com^
 ||yawpedluket.rest^
 ||ycqq-protect.pro^
@@ -27601,6 +27682,7 @@
 ||alludesexptl.cyou^
 ||alluredscrout.com^
 ||alluviocoiffe.cfd^
+||alnuingarret.cyou^
 ||althinglogans.com^
 ||alvearypilin.qpon^
 ||amanistgobiid.com^
@@ -27653,6 +27735,7 @@
 ||apozemzebrule.com^
 ||app.189tutors.com^
 ||app.getsentry.com^
+||appelsbrucia.rest^
 ||applierlignes.com^
 ||applstr.com^$popup
 ||appsupport.qq.com^
@@ -27775,6 +27858,7 @@
 ||befistelvish.shop^
 ||beglideanvil.rest^
 ||begunksplints.com^
+||bellowgifting.com^
 ||belugascompte.cfd^
 ||bemoanhidlins.com^
 ||bemolthervati.com^
@@ -27812,6 +27896,7 @@
 ||birledjuices.rest^
 ||birotacours.click^
 ||birrusstunty.qpon^
+||biserezoned.click^
 ||bisleytaxine.cyou^
 ||biteanxiously.com^
 ||bj-gov-cn.website^
@@ -28013,6 +28098,7 @@
 ||charmingplate.com^
 ||chartaejaper.cyou^
 ||chasmsrecite.cyou^
+||chassesrender.com^
 ||chawancaptate.com^
 ||chawanunfast.qpon^
 ||chazzenmoffle.com^
@@ -28145,6 +28231,7 @@
 ||cornedmurrina.com^
 ||correry.com^$popup
 ||correspclucky.com^
+||corrupt-raise.pro^
 ||cosmosjackson.com^
 ||cosplaygalaxy.com^
 ||cosshencoital.com^
@@ -28296,6 +28383,7 @@
 ||devilyconches.cfd^
 ||dewdroplagoon.com^
 ||dewermedidii.qpon^
+||dewierwurley.cyou^
 ||df888.eastday.com^
 ||dianomi.com^$popup
 ||dicterycluff.qpon^
@@ -28578,6 +28666,7 @@
 ||fishmanjewism.com^
 ||fistfulrilly.qpon^
 ||fitnessmapper.com^
+||fixiontousche.cfd^
 ||fizzerbivalve.cfd^
 ||flagads.net^$popup
 ||flamesgleamed.com^
@@ -28716,6 +28805,7 @@
 ||getterapheses.com^
 ||getupcholeic.cyou^
 ||gfstrck.com^$popup
+||ghettotibiale.cfd^
 ||ghoomdishful.cyou^
 ||gibbusdauber.qpon^
 ||giftclothings.com^
@@ -28747,8 +28837,10 @@
 ||globaloffers.link^
 ||glomusregalia.com^
 ||gloriafacsim.cyou^
+||gloriousacorn.com^
 ||gloriousberry.pro^
 ||glossalstrums.cfd^
+||glossybargham.com^
 ||glostsganders.com^
 ||glowinghoney.mobi^
 ||glowingmeadow.com^
@@ -29096,6 +29188,7 @@
 ||kakatoeeverly.cfd^
 ||kakkaksowfoot.cfd^
 ||kalwaranorak.cyou^
+||kashgawarning.cfd^
 ||kayanwashery.cyou^
 ||kebabsscallom.cfd^
 ||kemrfkegdiiks.com^
@@ -29292,6 +29385,7 @@
 ||maffledevour.rest^
 ||mafroad.com^$popup
 ||magicads.nl^$popup
+||magicalanswer.com^
 ||magicalcarrot.com^
 ||magnetairport.com^
 ||magnonjohnnie.cfd^
@@ -29573,6 +29667,7 @@
 ||ofdewygzwpvjh.com^
 ||offenceperiod.com^
 ||officeklafter.com^
+||offletbouton.cyou^
 ||offshoregoods.com^
 ||offsideweaned.com^
 ||ogavjmydvhvqe.com^
@@ -29603,6 +29698,7 @@
 ||onwardviolate.com^
 ||oopatet.com^$popup
 ||openrcv.baidu.com^
+||operasfunned.rest^
 ||operationnail.com^
 ||opticlygremio.com^
 ||opticsmonimia.cfd^
@@ -29710,6 +29806,7 @@
 ||perfectmarket.com^
 ||performance89.com^
 ||permissible67.com^
+||permutation63.com^
 ||pernodendball.com^
 ||perpentiatric.cfd^
 ||persiobereave.cfd^
@@ -29904,6 +30001,7 @@
 ||qr-player-new.com^
 ||qszcdmiwrcxrk.com^
 ||qtcdjwwotogic.com^
+||quackyetouffe.com^
 ||qualifiedblog.com^
 ||quantumlagoon.com^
 ||quarterdeck96.top^
@@ -30152,6 +30250,7 @@
 ||secureconv-dl.com^
 ||securehostdns.com^
 ||secureleadsrn.com^
+||securemoropus.com^
 ||securityannex.net^
 ||sedodna.com^$popup
 ||seepedenticed.com^
@@ -30159,6 +30258,7 @@
 ||segreencolumn.com^
 ||seineslimpsey.cfd^
 ||selectskrafts.com^
+||selinaabater.cyou^
 ||sellingafaced.com^
 ||semblehooping.com^
 ||seniordynamic.com^
@@ -30186,6 +30286,7 @@
 ||shamimtanguin.com^
 ||shanechkalik.qpon^
 ||sharepenknife.com^
+||sharpybirks.click^
 ||shawnyuprear.cyou^
 ||she-want-fuck.com^
 ||sheargovernor.com^
@@ -30249,6 +30350,7 @@
 ||slingtruckle.cyou^
 ||slippykytoon.cyou^
 ||slopedcharter.com^
+||slotslotions.cyou^
 ||slowupsacrist.com^
 ||slsuggestion.live^
 ||smackedtapnet.com^
@@ -30311,6 +30413,7 @@
 ||spirteddvaita.com^
 ||spitefulriver.com^
 ||spklmis.com^$popup
+||splashandroll.com^
 ||splendidaspen.com^
 ||splendidlinen.com^
 ||splendidstone.com^
@@ -30320,6 +30423,7 @@
 ||spoileddaring.com^
 ||spoiledtepees.com^
 ||spokesdonnie.rest^
+||spokesmazed.click^
 ||spotlessstamp.com^
 ||spotlesstotal.com^
 ||spotscenered.info^
@@ -30449,6 +30553,7 @@
 ||szvukrkrtmody.com^
 ||t85itha3nitde.com^
 ||tabiraathecae.com^
+||tabletfirmly.cyou^
 ||taenitebows.click^
 ||tailfoolproof.com^
 ||tailorydemele.com^
@@ -30489,6 +30594,7 @@
 ||technoshadows.com^
 ||tedgegaster.click^
 ||tediousticket.com^
+||tellinagleyde.cfd^
 ||tenlets.com^$popup
 ||tennisnewlins.com^
 ||tenserrelents.com^
@@ -30673,6 +30779,7 @@
 ||unlinksdefet.rest^
 ||unlockfilenow.com^
 ||unluckyrecent.com^
+||unmanedkulmet.com^
 ||unmossybitte.cyou^
 ||unmountunfree.cfd^
 ||unnaturalcask.com^
@@ -31052,6 +31159,7 @@
 ||58o2nglpvklow8.cfd^
 ||5mgvhi5l53zx4i.cfd^
 ||5toft8or7on8tt.com^
+||625f17x2om143k.cfd^
 ||68287zubo85737.com^
 ||6by30.com^$document
 ||6v4.cn^$third-party
@@ -31228,6 +31336,7 @@
 ||agkmngwhtwtni.site^
 ||aglanceciting.cyou^
 ||aglancedariole.cfd^
+||aglaresvante.click^
 ||agnruzedegphs.site^
 ||agqrzufnxmmyu.site^
 ||agreeabletouch.com^
@@ -31339,6 +31448,7 @@
 ||annexeapocarp.qpon^
 ||annoyedairport.com^
 ||annoyingclover.com^
+||annuentglumous.com^
 ||annulargulleys.com^
 ||anomaloustinge.com^
 ||anqbfvjhoatdf.site^
@@ -31487,6 +31597,7 @@
 ||authognu.com^$popup
 ||automobiledeem.com^
 ||auuaoiqnxttxp.site^
+||auvjlnmqowfxn.site^
 ||auyydavghsuox.site^
 ||auzrhbhbylxhy.site^
 ||auztzwjhpjwwm.site^
@@ -31646,6 +31757,7 @@
 ||belledemodins.shop^
 ||bellmandrawbar.com^
 ||bellowbackyard.com^
+||belygylykijife.com^
 ||belzwnejegbew.site^
 ||bemiresdeinos.qpon^
 ||bemlgunlaqxgv.site^
@@ -31724,6 +31836,7 @@
 ||binioudaikers.cyou^
 ||binioumusales.rest^
 ||biopsypainless.com^
+||bioqzwkxkwneq.site^
 ||biprismmillie.cyou^
 ||biqhnzqiljycl.site^
 ||birkuqpprfemv.site^
@@ -32092,6 +32205,7 @@
 ||cemeteryfrogs.info^
 ||cenaclesuccoth.com^
 ||cenotesbotein.qpon^
+||centageswacken.com^
 ||centralnervous.net^
 ||centricgaffkya.com^
 ||centricgrummer.com^
@@ -32274,6 +32388,7 @@
 ||colloqcatapan.cyou^
 ||colmarsballism.cfd^
 ||colobinresever.com^
+||cololaquarry.click^
 ||coloradoserves.com^
 ||colorfulsunset.com^
 ||coloringisland.com^
@@ -32712,6 +32827,7 @@
 ||dnwmeaivtrhfp.site^
 ||dobbomqaokbpw.site^
 ||docpicvggkfcp.site^
+||docsnsowpvltz.site^
 ||doct-umb.org^$popup
 ||dodderytactite.com^
 ||doebirddrowner.com^
@@ -32767,6 +32883,7 @@
 ||dryzwmskikisl.site^
 ||drzwloikkfnty.site^
 ||dshsnxfcjwdhpe.com^
+||dshvoxzzadsfc.site^
 ||dsmtlxxmhsdea.site^
 ||dspultra.com^$popup
 ||dstimaariracon.org^
@@ -32917,6 +33034,7 @@
 ||eidolicresigns.cfd^
 ||eigbxvnpedwcv.site^
 ||eightcontented.com^
+||eightslaired.click^
 ||eiiknsfpyarmi.site^
 ||eiixtnogpnebt.site^
 ||eilloupnjlzoj.site^
@@ -33116,6 +33234,7 @@
 ||eweszlrjysczx.site^
 ||ewftroiauuftd.site^
 ||ewgnolruloumk.site^
+||ewgvcjjyxgogc.site^
 ||ewhbhpsapnlhz.site^
 ||ewljkkutvnvhl.site^
 ||ewpjmfuuctyoj.site^
@@ -33217,6 +33336,7 @@
 ||feckfulmisaver.com^
 ||feed-xml.com^$popup
 ||feedytoyerbks.cyou^
+||feevcurpsryrh.site^
 ||fegekejynewyhe.com^
 ||fellowearnwave.com^
 ||feluccabellota.com^
@@ -33420,6 +33540,7 @@
 ||fuhzuajqwcmyl.site^
 ||fulgentrosalyn.com^
 ||fulohsdudxyhc.site^
+||fungatewhalers.com^
 ||fupwovtxzcfcl.site^
 ||furoleevehood.cyou^
 ||furrowhardship.com^
@@ -33429,6 +33550,7 @@
 ||fveamyioppgja.site^
 ||fvegszynsnlmx.site^
 ||fvgywvnchmqgy.site^
+||fvhmdcxuowpcs.site^
 ||fvojvsrvvywup.site^
 ||fwbvjxsmvznfpu.com^
 ||fwcqjspysnncn.site^
@@ -33479,6 +33601,7 @@
 ||gaqxkizfpyhpc.site^
 ||gargledforwrap.cfd^
 ||garppjpuuhbby.site^
+||gasipedibexide.com^
 ||gaslikepipiri.rest^
 ||gatemanquixote.cfd^
 ||gathersguidon.qpon^
@@ -33575,8 +33698,10 @@
 ||gkazhtoelmsok.site^
 ||gkdfqaetgjufu.site^
 ||gkeaaauospljg.site^
+||gkhowdigwwclj.site^
 ||gkjiqxvktjmla.site^
 ||gkmjovbmwuldf.site^
+||gkrtvskehctpc.site^
 ||gkykualpafxny.site^
 ||glaoxxxppcvwz.site^
 ||glassedflogs.click^
@@ -33851,12 +33976,14 @@
 ||heavenomitzoom.com^
 ||heavilyfirming.com^
 ||heezyocdqfdfk.site^
+||hefazacfaqrma.site^
 ||heimdalunwired.cfd^
 ||hejdlnmicpblpm.com^
 ||helewouaskaris.com^
 ||hellingaliment.com^
 ||helvineslaked.rest^
 ||hemzwfinlnwoi.site^
+||hentaitracking.com^
 ||hentheautumnca.org^
 ||heroicssethite.com^
 ||heroidsliming.qpon^
@@ -34001,6 +34128,7 @@
 ||hpflxxdwnbvpda.com^
 ||hpilzison-r.online^
 ||hpiojmhtsxdvy.site^
+||hpixuuwaonifa.site^
 ||hplorfdbzidtd.site^
 ||hpojauedaxizv.site^
 ||hpqiktoilcksn.site^
@@ -34049,6 +34177,7 @@
 ||huluads.info^$popup
 ||humblerenamour.com^
 ||humbleswagaun.cyou^
+||humbuggaybine.cyou^
 ||humdrumhobbies.com^
 ||humflingenmity.com^
 ||humming-family.com^
@@ -34474,6 +34603,7 @@
 ||jezjwauhqqvor.site^
 ||jfiklgnbjnapo.site^
 ||jfjjkyifclsve.site^
+||jfjypahszciyg.site^
 ||jfneispdtvowp.site^
 ||jfnjgjoxslegl.site^
 ||jfsdiwmnbsk009.top^
@@ -34509,6 +34639,7 @@
 ||jiehsiazrrkql.site^
 ||jieiiqsvalqto.site^
 ||jiixihyctjsni.site^
+||jikpjpsrtlekt.site^
 ||jilioadvrvpwm.site^
 ||jilwueaoshhby.site^
 ||jimgfxkebskny.site^
@@ -34535,6 +34666,7 @@
 ||jlpfbhmefcthbk.com^
 ||jlpuzawkaasxh.site^
 ||jlvhwqtkmttgq.site^
+||jlvzsbfadvfsd.site^
 ||jmapeizllrhna.site^
 ||jmbmhunbzvhrk.site^
 ||jmdreenduebqz.site^
@@ -34547,6 +34679,7 @@
 ||jmxsjlihpudfk.site^
 ||jmzoufvwxiswf.site^
 ||jnbhi.com^$document
+||jnevszkswuwat.site^
 ||jnhykgiysawuq.site^
 ||jnjkkvkfwnlrd.site^
 ||jnoxpedpszqfok.com^
@@ -34633,6 +34766,7 @@
 ||jssuuqiylxoga.site^
 ||jstkctjbhujhg.site^
 ||jsuffdjrzpwcw.site^
+||jswnbjpjaswhn.site^
 ||jszwcvutrlpcr.site^
 ||jtdkmjuiogidh.site^
 ||jthkegumzcwkz.site^
@@ -34689,6 +34823,7 @@
 ||jxnvvzrqotnqs.site^
 ||jxnwbnxslrjvds.com^
 ||jxrceejdygfap.site^
+||jxuvavlvpdsxy.site^
 ||jxuwhxgwftoqv.site^
 ||jxvhcvhdeaadf.site^
 ||jxxeqpqxlionl.site^
@@ -34730,6 +34865,7 @@
 ||karelanetters.cyou^
 ||katnhdjdmtujp.site^
 ||kaudawwhwjllo.site^
+||kayjulfssghtx.site^
 ||kbimwfgxmmefa.site^
 ||kblitsylodivj.site^
 ||kbogmhqtrpiwh.site^
@@ -34756,6 +34892,7 @@
 ||kdlzhlzdielmy.site^
 ||kdrwbvnzyvnwi.site^
 ||kdrxsyazaisva.site^
+||kdwkvehofsbjo.site^
 ||keelsongluing.cyou^
 ||keentiedknives.com^
 ||keeperpolearm.cyou^
@@ -34896,6 +35033,7 @@
 ||ktbcgwvjklsck.site^
 ||ktebnatenmvaa.site^
 ||ktetxsziozrhq.site^
+||ktimgriqsqoln.site^
 ||ktnffoevvbaco.site^
 ||ktocmwvtlivyq.site^
 ||ktpzzvnffdttj.site^
@@ -35093,6 +35231,7 @@
 ||liopirrnlflykv.com^
 ||lipemiaaliptae.com^
 ||liplesssaligot.com^
+||lipurialibant.rest^
 ||liqddkrgoykak.site^
 ||liqnkbkszalmy.site^
 ||liquid-student.com^
@@ -35260,6 +35399,7 @@
 ||lvyiigkezmlhp.site^
 ||lw.musictarget.com^
 ||lwahyysblqbez.site^
+||lwcjnpzrmzzwn.site^
 ||lwfnfwgbkgryv.site^
 ||lwjbvkjetnpui.site^
 ||lwkkvvjzmqkwm.site^
@@ -35447,6 +35587,7 @@
 ||mislaysdraping.com^
 ||missileaffich.cyou^
 ||missionrewards.com^
+||mistendchukkas.cfd^
 ||misweenownself.com^
 ||mixeukcscwlcp.site^
 ||mizfdyhwsrqct.site^
@@ -35517,6 +35658,7 @@
 ||montanetrawler.cfd^
 ||monthspathsmug.com^
 ||mooncrustpizza.com^
+||mordantapnoeal.com^
 ||mosrtaek.net^$popup
 ||motherlynative.com^
 ||moulagebaconer.com^
@@ -35631,6 +35773,7 @@
 ||mylot.com^$document
 ||mymbfwwvaltwp.site^
 ||mymexpsaqjzfj.site^
+||mynahsbumpoff.cyou^
 ||myperfect2give.com^
 ||myquvkogzenyq.site^
 ||myrpoluowphmic.com^
@@ -35836,6 +35979,7 @@
 ||northbridgeads.com^
 ||northswindock.qpon^
 ||noshercreches.qpon^
+||notateslinsang.com^
 ||notebookballet.com^
 ||notify.bugsnag.com^
 ||notimoti.com^$popup
@@ -35906,6 +36050,7 @@
 ||nutritiousbean.com^
 ||nuvjeisrkigpv.site^
 ||nuvuhhjuqiuat.site^
+||nuzybrqglvfaf.site^
 ||nvekimjufdbfx.site^
 ||nviifyqkqwtuu.site^
 ||nvizqbnlvfrfr.site^
@@ -36060,6 +36205,7 @@
 ||ojxtxmaivsavq.site^
 ||ojyktbviwfbqx.site^
 ||ojyneijlxlekv.site^
+||okgwvamwlosem.site^
 ||okhzwjshcpqjz.site^
 ||okigapxooygky.site^
 ||okkxvcuspgayc.site^
@@ -36107,6 +36253,7 @@
 ||onlinepromousa.com^
 ||onmanectrictor.com^
 ||ontrklnk.com^$popup
+||onxxmfrfpkbit.site^
 ||oodxgdzqljgfy.site^
 ||oofuyuofwnfex.site^
 ||ooicwuzyogfqp.site^
@@ -36318,6 +36465,7 @@
 ||pdkiqznelwvdj.site^
 ||pdlhbgrqgjndo.site^
 ||pdogbyrewtabk.site^
+||pdpcghhoxhvns.site^
 ||pdwohozrzypdc.site^
 ||pdzrlzffdtgig.site^
 ||pe78vqq3bcgtny.cfd^
@@ -36366,6 +36514,7 @@
 ||pevrksshtngcg.site^
 ||pevrucuprvepl.site^
 ||pexcsvjiecyoi.site^
+||peyqdokzkrkew.site^
 ||pezcuiqgpqrhs.site^
 ||pezdiplheaqfj.site^
 ||pezexcqzeofwg.site^
@@ -36442,6 +36591,7 @@
 ||pjnzvzinwwnvn.site^
 ||pjvcbvjfrzniy.site^
 ||pjytestjhxkuc.site^
+||pkfrlllofjhhx.site^
 ||pkmyexkljzdfy.site^
 ||pkquohzukaqvsu.com^
 ||pkwgguigtifii.site^
@@ -36606,6 +36756,7 @@
 ||prqybxgxhehvu.site^
 ||prsutbxjqvriz.site^
 ||pryerssnuffed.cyou^
+||prytheeelong.click^
 ||psauwaun.com^$popup
 ||pscjpstkkqcmo.site^
 ||psdovpvghfphju.com^
@@ -36972,6 +37123,7 @@
 ||rambo.xhamster.com^
 ||ramismguarabu.qpon^
 ||rammishruinous.com^
+||ranchesinfixed.com^
 ||ransomssixtine.com^
 ||raosmeac.net^$popup
 ||raphidewakener.com^
@@ -37000,6 +37152,7 @@
 ||rbzwxevjjkjjc.site^
 ||rcdjlpqydhont.site^
 ||rcdn-web.com^$popup
+||rchmczxgbmltj.site^
 ||rcjrvsxcsgdpx.site^
 ||rcqeuzctbselw.site^
 ||rcvobudipmrke.site^
@@ -37094,6 +37247,7 @@
 ||resortsdirigo.qpon^
 ||respotcapered.cyou^
 ||ressqretcwdkp.site^
+||restfulretling.com^
 ||retainedmonday.com^
 ||retapedamidase.com^
 ||retestscortin.rest^
@@ -37163,6 +37317,7 @@
 ||rjajotovkkkir.site^
 ||rjgfvejdujegg.site^
 ||rjvgkmahuzded.site^
+||rkgyuieapubhp.site^
 ||rklmkbslgkdji.site^
 ||rkplwnnwdmtec.site^
 ||rkqukvcjklmns.site^
@@ -37632,6 +37787,7 @@
 ||soikcqzgvthsg.site^
 ||solanosawmont.cyou^
 ||solaranalytics.org^
+||solariaselves.cyou^
 ||solionsbebops.cyou^
 ||solutioanzac.click^
 ||somalounshiny.rest^
@@ -37801,6 +37957,7 @@
 ||sumugwdriwrsf.site^
 ||sunflowercross.com^
 ||sunnilygaiting.cfd^
+||sunnyreception.com^
 ||sunortdndmmlv.site^
 ||supaoyedsvqnb.site^
 ||superbjudgment.com^
@@ -37906,6 +38063,7 @@
 ||tartarmatelot.rest^
 ||tastelesstrees.com^
 ||tatfuneyuwbqk.site^
+||tatopksraaqsw.site^
 ||tattiesdefined.com^
 ||tattiesstomped.com^
 ||taxiwayfruited.com^
@@ -37997,6 +38155,7 @@
 ||tgvtlpjqnsiwm.site^
 ||thafqlstoiluv.site^
 ||thairoob.com^$popup
+||thankfulfalcon.com^
 ||thasianhyenine.com^
 ||thebetterdealz.com^
 ||theepsie.com^$popup
@@ -38065,6 +38224,7 @@
 ||tjwsg.com^$document
 ||tjxcqzyrfamtk.site^
 ||tkbtgedqqopnz.site^
+||tkfragmhqegjy.site^
 ||tkisgextlkzce.site^
 ||tkmuhrblkxwov.site^
 ||tkmwrpqilprfm.site^
@@ -38219,6 +38379,7 @@
 ||ttoejmxwlecin.site^
 ||ttoqvluihdcbr.site^
 ||ttp9juy356nnq5.cfd^
+||ttpikkvfmcxlh.site^
 ||ttwrxzsuzddfg.site^
 ||ttwxygpmhutqp.site^
 ||ttxkxmieazqwq.site^
@@ -38377,6 +38538,7 @@
 ||uluhflyvyihwfm.com^
 ||ulwvsbezpsgff.site^
 ||umaoyubtybuzq.site^
+||umbonalplashet.com^
 ||umini.shujupie.com^
 ||umisrvofhmysc.site^
 ||umkchjusteppy.site^
@@ -38385,6 +38547,7 @@
 ||umqosmlnjdrwl.site^
 ||umughhezczfpy.site^
 ||umyygnninbaak.site^
+||unalivemamluk.cyou^
 ||unawaredasheen.com^
 ||unawarelimited.com^
 ||unbecominghall.com^
@@ -38453,6 +38616,7 @@
 ||uozbwocqypahe.site^
 ||upcuoicobbycl.site^
 ||updomeodontic.qpon^
+||updriedglobose.com^
 ||upfieldswirly.cyou^
 ||upfithzjdhsii.site^
 ||upfloodarrgt.click^
@@ -38680,6 +38844,8 @@
 ||vinelwrhmqzsd.site^
 ||violationtones.com^
 ||violentenclose.com^
+||violetdrizzle.info^
+||violetdrizzle.mobi^
 ||viosdojjklsuq.site^
 ||vipwqpsoxnmwt.site^
 ||viqonnkopkkjp.site^
@@ -38838,6 +39004,7 @@
 ||vzxdzrbzeesko.site^
 ||vzzvfpvwyyhfvo.com^
 ||w9kcl4q8umguc4.cfd^
+||wabronagynary.cyou^
 ||wafturebollard.com^
 ||wagatihobble.click^
 ||waggonerprepay.com^
@@ -38923,6 +39090,7 @@
 ||weyfrlgbpcvxo.site^
 ||weytnksofbrsj.site^
 ||wfcexmwunmimo.site^
+||wfclrgukbltkk.site^
 ||wfivgvbqbbmtf.site^
 ||wgaesioplofoq.site^
 ||wgerhfypjlycg.site^
@@ -38997,6 +39165,7 @@
 ||wjualftrzhelu.site^
 ||wjwnubjrgbmic.site^
 ||wkcltobnpuxtr.site^
+||wkdkmhrvhgdgq.site^
 ||wkqbmyjcuqfxm.site^
 ||wktowncuthsvf.site^
 ||wkxypxkzntijg.site^
@@ -39383,6 +39552,7 @@
 ||xvcpswjhknnwy.site^
 ||xvgsvqvwscsrg.site^
 ||xvndpbjwhhvnfu.com^
+||xvp5fixtefmmgn.cfd^
 ||xvtqdotyggrjt.site^
 ||xvvvuchrlkezb.site^
 ||xvwqzyslwwvld.site^
@@ -39426,6 +39596,7 @@
 ||xzirtthocqpwgy.com^
 ||xzlzfiseeuxfw.site^
 ||xzoxfwmmnnnjfv.com^
+||xzpottvpuhgom.site^
 ||xzzcqmzxuxhue.site^
 ||y87.me^$third-party
 ||yabagaisiityc.site^
@@ -39593,12 +39764,14 @@
 ||yqantasacylcf.site^
 ||yqgbrupozdfrn.site^
 ||yqhbbppxapnzx.site^
+||yqimfebwvumsp.site^
 ||yqkwcllyovqko.site^
 ||yqnvdpdkshsoc.site^
 ||yqwmvnvbhotkw.site^
 ||yqyuudrknhwsd.site^
 ||yraexzjnxasnz.site^
 ||yrdsdifwwlicc.site^
+||yrgazznczajzt.site^
 ||yriurcefqbxtb.site^
 ||yrixtfepqyfqx.site^
 ||yrlovhdvzrdxs.site^
@@ -39612,6 +39785,7 @@
 ||yscuspceqmprq.site^
 ||ysesials.net^$popup
 ||ysieoscwufeki.site^
+||yssfilludzugm.site^
 ||yswrwlzzbhqjs.site^
 ||ysxbgquecngah.site^
 ||ytgqhzfahpcep.site^
@@ -39663,6 +39837,7 @@
 ||yyqplhybohnhr.site^
 ||yyroyyipsitcf.site^
 ||yysupnvlmqddp.site^
+||yyuoaaxcebkfj.site^
 ||yywkaozqywjqux.com^
 ||yyxjwgyzltmkf.site^
 ||yyxpearkrincp.site^
@@ -39701,6 +39876,7 @@
 ||zbkrmwrzftiav.site^
 ||zbnmyrdxthmbl.site^
 ||zborqhpkcjsao.site^
+||zbpralfctfgjj.site^
 ||zbrjapghdgvryv.com^
 ||zbuoaladqqhwl.site^
 ||zbxkodxbkldoq.site^
@@ -39808,6 +39984,7 @@
 ||znutlgbuoivtq.site^
 ||znuzsttrjyeir.site^
 ||znwtactvshtov.site^
+||znxiebilgqwfk.site^
 ||zoaavvumyukwq.site^
 ||zoaxnpworejgn.site^
 ||zodescdmuxxqq.site^
@@ -39868,6 +40045,7 @@
 ||zuoazupkztbvi.site^
 ||zusgorphsbeny.site^
 ||zutwucwehchzl.site^
+||zutzftoqfcjwk.site^
 ||zuujydolvhkzi.site^
 ||zuwnqfdzojfzk.site^
 ||zuzimbnhrfawf.site^
@@ -40046,6 +40224,7 @@
 ||adexchangeclear.com^
 ||adexchangecloud.com^
 ||adexchangerapid.com^
+||adfractal.com^$popup
 ||adhealers.com^$popup
 ||adjuggler.net^$popup
 ||adkmbc.com^$document
@@ -40130,6 +40309,7 @@
 ||ahm.jiankang123.net^
 ||ahobsewcjigev.space^
 ||ahwdctomlghib.space^
+||ahwpobhbexnhu.space^
 ||ahxeukmkoexjx.space^
 ||ahzojwemwlrow.space^
 ||aicryelrhhwya.space^
@@ -40233,6 +40413,7 @@
 ||aqeognplbpirm.space^
 ||aqkqlshhyfmbf.store^
 ||aqkvvkwriwqzm.space^
+||aqmcrqabfegby.space^
 ||aqoifpujbbptd.space^
 ||aqtatiupixndy.space^
 ||aqubzryzaqdxe.space^
@@ -40625,6 +40806,7 @@
 ||bvczfysynljyd.store^
 ||bveaafwiwktxb.space^
 ||bvewsgtwrbnaw.space^
+||bvfsnsergosec.space^
 ||bvlhbzhwkhfoc.space^
 ||bvtmvalgidefh.store^
 ||bvupjqkxxrgqr.space^
@@ -40686,6 +40868,7 @@
 ||cattlecommittee.com^
 ||caveletganoine.qpon^
 ||caxmaudwrrrjp.space^
+||cbcjwzuppxdag.space^
 ||cbhadfiwcdgsl.space^
 ||cbihvjploytkp.store^
 ||cbjtfkjfukuyb.store^
@@ -40699,6 +40882,7 @@
 ||cbxigxgngumtp.space^
 ||ccidedogerppw.space^
 ||cckxkdwesfaue.space^
+||cclqstceqvzja.space^
 ||ccncyngyyiwpz.space^
 ||ccnvdnqahkmno.space^
 ||ccpqzlqzfxqey.space^
@@ -40766,6 +40950,7 @@
 ||civilerunfeaty.shop^
 ||ciwplazwumpsd.space^
 ||ciwswcooilzwj.space^
+||cizndceagtzcd.space^
 ||cjckvqrfbiqid.space^
 ||cjknvvkqxknay.space^
 ||cjmtydddutfcj.space^
@@ -41090,6 +41275,7 @@
 ||dfyknirqkmity.space^
 ||dgfsajonlckrp.store^
 ||dgmmntcknzljy.space^
+||dgndpwwitbjog.space^
 ||dgoldsaidthewal.org^
 ||dgoynwlmoxgsx.space^
 ||dgwnczabiojka.space^
@@ -41194,6 +41380,7 @@
 ||drabimprovement.com^
 ||drakpaihsdnbr.space^
 ||drillcompensate.com^
+||drinvexis.com^$popup
 ||drjzinnwzaued.space^
 ||droghvadutsov.space^
 ||droopingskilful.com^
@@ -41221,6 +41408,7 @@
 ||dujmhxypzptan.space^
 ||dukltbnagegre.space^
 ||duloyiyfftqfa.space^
+||dunpiikyujkos.space^
 ||duopolyfresher.qpon^
 ||dup.baidustatic.com^
 ||duregqgfvravp.space^
@@ -41286,6 +41474,7 @@
 ||eealrrwurmesx.space^
 ||eegaizkumkpjk.space^
 ||eepngjlpomkcr.space^
+||eeritqaihovhd.space^
 ||eevhqgeudnqeg.space^
 ||efbgeebqzeqbs.space^
 ||effectivehealthy.cn^
@@ -41494,6 +41683,7 @@
 ||ezvijslewvvhu.store^
 ||ezvthdrknbfad.space^
 ||ezxkarybihqoo.space^
+||f9op3qm6hjpej95.cfd^
 ||faaghupwithrd.space^
 ||fabulousbooking.com^
 ||facultativethus.com^
@@ -41566,6 +41756,7 @@
 ||fgnvnqsoqehlp.space^
 ||fgxsmuyzcrshu.space^
 ||fgxuxjsfbhhnd.space^
+||fgyarrbhpgyad.space^
 ||fgyhvzvoxlyvs.space^
 ||fgzczmbjzeqfi.space^
 ||fheylsmakubtc.space^
@@ -41603,6 +41794,7 @@
 ||fk5lv2qyqoclnk.rest^
 ||fkblbasqbmxvx.space^
 ||fkdeavpxkjuoa.space^
+||fkdovjagjrvhp.space^
 ||fkhqplyxmaafw.space^
 ||fkhwblrosnlrc.space^
 ||fklfsnsaeijok.space^
@@ -41745,6 +41937,7 @@
 ||fxgsllikmycya.space^
 ||fxgzkkroeavcj.space^
 ||fxmqrdjgbfqfl.space^
+||fxnccckgbejbe.space^
 ||fxuuakhpzrcgx.space^
 ||fxwlyddrjhupc.store^
 ||fycltijkdbwro.space^
@@ -41754,6 +41947,7 @@
 ||fyzbeagfrxsrl.space^
 ||fzdwntsrbrodu.space^
 ||fzoggyqmjxyhg.space^
+||fzokunbkvomrj.space^
 ||fzvzplfgafdkp.space^
 ||fzymwqgoauaoi.space^
 ||fzzmhdhmbqbuu.space^
@@ -42102,6 +42296,7 @@
 ||hnnwonwjeiqpq.space^
 ||hnodmvcgffene.space^
 ||hnrgmc.com^$document
+||hnwmuxeviifiz.space^
 ||hnzjwtcajadzi.space^
 ||hoctmhlqtztpp.space^
 ||hoebchzyhnrqy.space^
@@ -42109,6 +42304,7 @@
 ||hofxbrhznoggg.space^
 ||hogubqiagoail.space^
 ||hokmlnzfftxvg.space^
+||hollow-mortgage.pro^
 ||hollowsuspicion.com^
 ||homogenjustest.cyou^
 ||honestywildlife.com^
@@ -42281,6 +42477,7 @@
 ||ikdcsxcojvcif.space^
 ||ikdttmwzfbfdg.space^
 ||ikecwekdmbftc.space^
+||ikhszikjbmigy.space^
 ||ikjrfzjaaonhk.space^
 ||ikkakvnicwguw.store^
 ||ikquaycaaygib.space^
@@ -42434,6 +42631,7 @@
 ||ixlnharurbvjq.space^
 ||ixltsrzszinaz.space^
 ||ixmmlinyririp.space^
+||ixodianstridor.rest^
 ||iydzvordgluos.space^
 ||iyfsearch.com^$popup
 ||iylmhxsetacid.space^
@@ -42742,6 +42940,7 @@
 ||khrxilqpinlvr.store^
 ||kickupsblackey.cyou^
 ||kidneyconfirmed.com^
+||kiluckdombeya.click^
 ||kingtrck1.com^$popup
 ||kinkadservercdn.com^
 ||kipvptyusewoq.space^
@@ -42845,6 +43044,7 @@
 ||kvylquisaduxr.store^
 ||kvzoohgcmwppc.space^
 ||kwbdjazbglump.space^
+||kwdefstvcoxrs.space^
 ||kwjfejtnfuxlj.space^
 ||kwlmpwbrsennw.space^
 ||kwmtfcylgivln.space^
@@ -42957,6 +43157,7 @@
 ||lhqzzfdpqemuq.space^
 ||liabilitypillar.com^
 ||liawgtbqbeaeq.space^
+||libsobmkpljgr.space^
 ||licluumkehiwi.store^
 ||liduvxoyivocr.space^
 ||liftedknowledge.com^
@@ -42987,6 +43188,7 @@
 ||ljeczfbxwvthy.space^
 ||ljkeuetrgzouh.space^
 ||ljpnovfknjqyl.space^
+||ljslnvzgzgogx.space^
 ||ljwaerigtjrxe.store^
 ||ljyhzllzoymxq.space^
 ||lkeyidvswkszr.space^
@@ -43097,6 +43299,7 @@
 ||lxhynlbajzscl.space^
 ||lxjhcvabfkjuo.space^
 ||lxkiqokunemfn.space^
+||lxumneedyxtta.space^
 ||lxyvpfalzuhnx.space^
 ||lxzxdjbukydjs.space^
 ||lyevznvskwrji.space^
@@ -43150,6 +43353,7 @@
 ||mbvubhvcfcjju.space^
 ||mbyfhkzasrxbn.space^
 ||mbytyeonamnqc.space^
+||mcpoewqoubdvs.space^
 ||mctxyvltgfvuv.space^
 ||mdbkdndghnjpi.space^
 ||mddsp.info^$document
@@ -43433,6 +43637,7 @@
 ||newsforyourmood.com^
 ||newtabextension.com^
 ||nextoptim.com^$popup
+||nf4t7vpl7uo6f4.rest^
 ||nfitvkybxaibh.space^
 ||nfpxrhlnxtbpx.space^
 ||nfzlqrbklkecs.space^
@@ -43487,6 +43692,7 @@
 ||nkueonpkfsaiy.space^
 ||nkwampojlqbic.space^
 ||nkzraznjstbsv.space^
+||nldusdgdplxzv.space^
 ||nlerkltdcsznn.space^
 ||nllzvzafpfodg.space^
 ||nlpgpqenszxry.space^
@@ -43546,6 +43752,7 @@
 ||nqthdvvtqqkqb.space^
 ||nqwmppsbexkjv.space^
 ||nrgdsbuviocit.store^
+||nrlvxjctpgxjn.space^
 ||nrprdseycmmid.space^
 ||nrrofvqgzprnb.space^
 ||nrs6ffl9w.com^$popup
@@ -43687,6 +43894,7 @@
 ||ohwhejfefovlo.space^
 ||ohyswagriuexx.space^
 ||oi.lesbianbliss.com^
+||oicjxcuwrbfra.space^
 ||oifyyeiuwnpzc.space^
 ||oihjkobiyortd.space^
 ||oiitisdcarhwh.space^
@@ -43741,6 +43949,7 @@
 ||openxenterprise.com^
 ||oph1y9nvizeucbw.cfd^
 ||ophitesarician.qpon^
+||opiarxlezipul.space^
 ||oplarzxfsrvsj.space^
 ||oplronjeluagj.space^
 ||opoejchmxlppr.space^
@@ -43805,6 +44014,7 @@
 ||ovurfjpyhsidh.space^
 ||ovxbqejrplwam.space^
 ||owalqwcmzucjs.space^
+||owenistgaiassa.rest^
 ||oweqehfrmrlfm.space^
 ||owfijkhomxdfo.space^
 ||owhdishcnrrzq.space^
@@ -43892,6 +44102,7 @@
 ||pemsrv.com^$document
 ||penancesealike.cyou^
 ||penguinofpeace.cyou^
+||pennonsneology.cyou^
 ||peqfgslwvqndy.space^
 ||perceivequarter.com^
 ||perlikewiseamid.com^
@@ -44078,6 +44289,7 @@
 ||pulverizedangle.com^
 ||pulyczmkwzfwg.space^
 ||pulyxlgvrlqco.space^
+||pulzoclipcrxz.space^
 ||pupjmwmiqboii.space^
 ||puppilyendhand.rest^
 ||pupspu.com^$document
@@ -44112,6 +44324,7 @@
 ||pysdvwrawkwjz.space^
 ||pyyrzjysfrmqp.space^
 ||pzeqrifnmbatb.space^
+||pzklpvmtqgraw.space^
 ||pzsvltbfzoqwt.space^
 ||pzyzpohudsgnl.space^
 ||pzzkyiyiwhfkm.space^
@@ -44162,6 +44375,7 @@
 ||qfukqynwbmatq.space^
 ||qgglcgwaypdwz.space^
 ||qgkmvbxkskdeb.space^
+||qgnwclxhvvzaz.space^
 ||qguveforyqxvm.space^
 ||qguzeitrchyce.space^
 ||qhdlakajcgcul.space^
@@ -44390,6 +44604,7 @@
 ||rgcdcchqcmrka.space^
 ||rggctiphxzoco.space^
 ||rggzaqizlixgs.space^
+||rgpztknkpssmp.space^
 ||rgqneyzmihvdg.space^
 ||rgsampwohebpr.space^
 ||rgubhknmmseuy.space^
@@ -44401,6 +44616,7 @@
 ||rhizoidbrassic.cyou^
 ||rhjuemstwodrh.space^
 ||rhnoikbhtktjx.space^
+||rhypticuvalha.click^
 ||ribbonauthentic.com^
 ||rieixcwzvslxl.space^
 ||riffianteacart.qpon^
@@ -44447,8 +44663,10 @@
 ||rnenwctpstbsr.space^
 ||rnfdcvpvjcfuc.space^
 ||rnhonermxddxs.space^
+||rnjdvzznvwulp.space^
 ||rnjemaathjjge.space^
 ||rnmodtaeuegne.space^
+||rnnsfngtyhqrl.space^
 ||rnuyqdbtneeqc.space^
 ||robandsbosslet.cyou^
 ||rocivctofjzka.space^
@@ -44539,6 +44757,7 @@
 ||sabdljzmuakkt.space^
 ||sabjkwfbzjeip.space^
 ||sacatraoopuhue.cyou^
+||sacfzbeepndsj.space^
 ||saczvfpaeadxv.space^
 ||safelistextreme.com^
 ||saghandkerchief.com^
@@ -44580,6 +44799,7 @@
 ||scientificshirt.com^
 ||scixnmbaxkuls.space^
 ||scjylqtrugste.space^
+||scoffssaggard.click^
 ||scowpoppanasals.com^
 ||screechingstove.com^
 ||screenov.site^$popup
@@ -44646,6 +44866,7 @@
 ||shankedunwindy.cyou^
 ||sharpofferlinks.com^
 ||shebudriftaiter.net^
+||shgoiugxasgbq.space^
 ||shilongnianlopa.com^
 ||shindigoverdose.com^
 ||shiyiyuefalkjui.com^
@@ -44776,6 +44997,7 @@
 ||spiceoptimistic.com^
 ||spignetsidled.click^
 ||spinsterbidding.com^
+||spiroidbolson.click^
 ||spktdsjraqfae.space^
 ||spmdauzpayeda.space^
 ||spmkvrhdswqen.space^
@@ -44874,6 +45096,7 @@
 ||superficialeyes.com^
 ||supersedeforbes.com^
 ||suppliesabolish.com^
+||suppneabeknots.cyou^
 ||supposesealing.qpon^
 ||suqkscfrmdywh.space^
 ||suqxuqcyyeyzb.space^
@@ -44968,6 +45191,7 @@
 ||technoratimedia.com^
 ||teenytinycellar.com^
 ||teenytinytongue.com^
+||tehuecoethylic.cyou^
 ||teimyesrhvruc.space^
 ||telpherjunebud.qpon^
 ||telugunocence.click^
@@ -44976,6 +45200,7 @@
 ||terriblycompile.com^
 ||tesxmfmekkbln.space^
 ||tetmwfumvmybq.space^
+||tettauckxtnzr.space^
 ||tfamwgkiacqwb.space^
 ||tfhfrwaiwjbrb.space^
 ||tfldwmstgsyll.space^
@@ -45043,6 +45268,7 @@
 ||tldxkrbblwilm.space^
 ||tlfeivdeybass.store^
 ||tlojzxvxmjiti.space^
+||tlqy6io14v7zxm.rest^
 ||tlrzavbrosrsv.space^
 ||tlucfqhtavxyx.space^
 ||tluhigpbrybww.space^
@@ -45103,6 +45329,7 @@
 ||tpxludqpybpkx.store^
 ||tqswwgfjomczh.space^
 ||tqtabexgyuqel.space^
+||tqykuwbtkmboq.space^
 ||tqzkpqefezztt.space^
 ||tr-monday.xyz^$popup
 ||track4ref.com^$popup
@@ -45234,10 +45461,12 @@
 ||ucukokdokjydj.space^
 ||udeeakeymmowc.space^
 ||udinifleandhra.qpon^
+||udjdiplicvpjn.space^
 ||udxbyiawbxrnp.space^
 ||udxhzseguwjdr.space^
 ||uefgoulcwiqal.space^
 ||uerbcssuraiyf.space^
+||uetypsuvrutne.space^
 ||uevokddauuynh.space^
 ||uevwkndixetea.space^
 ||uexkrmglcmebk.space^
@@ -45257,6 +45486,7 @@
 ||ugvzvqhvrbnwh.space^
 ||ugxcvvfmhxjus.space^
 ||uhbzffgjbaqlu.space^
+||uhcjmheehtfow.space^
 ||uhdwoycyionrz.space^
 ||uhfydnwcpafcs.space^
 ||uhhhhvyezikfh.space^
@@ -45431,6 +45661,7 @@
 ||uxfvatxoqvrpf.space^
 ||uxhcxaomrnyqc.space^
 ||uxitlzusizsfk.space^
+||uxkhagmpzsbsq.space^
 ||uxlccmhwbtldq.space^
 ||uxsdrsxdjglvy.space^
 ||uxtyulroerfnt.space^
@@ -45722,6 +45953,7 @@
 ||wfiphsftezywo.space^
 ||wfkungbdlgkhf.space^
 ||wfrglsvwclwqp.space^
+||wfsqpdnmjyxqz.space^
 ||wgdotbbdbfktr.space^
 ||wgfqayocqadzp.space^
 ||wghkllhhoraeb.space^
@@ -45873,6 +46105,7 @@
 ||wvvmqsasndeup.space^
 ||wvvoousaenpzv.space^
 ||wvvxvfxbbsvcp.space^
+||wvyyuwtuefgdl.space^
 ||wvzoezmzjgixc.space^
 ||wwesvxfqdabhf.space^
 ||wwpvpbktgoets.space^
@@ -45916,6 +46149,7 @@
 ||xbiywrtuqbels.space^
 ||xbntrnsfgmhiw.space^
 ||xbylfjliltytf.space^
+||xccgwcsshrmrg.space^
 ||xccntpclgxpkn.space^
 ||xceehglvudviv.space^
 ||xcgqfltvwjepr.space^
@@ -46072,6 +46306,7 @@
 ||xznjmpdfeooje.space^
 ||xzsvornpknvxj.space^
 ||y22erxf4rvklk4o.cfd^
+||y6j7lxz72182jo.rest^
 ||yacfpnpspbvtd.space^
 ||yadsunkzjtzlb.space^
 ||yaewriejekoir.space^
@@ -46344,6 +46579,7 @@
 ||zmdhkqrkwiaeu.space^
 ||zmgmnkljwdlra.space^
 ||zmnhtaoilzrin.space^
+||zmsbredrszniq.space^
 ||zmxajgdfxmkrk.space^
 ||zn5k27612f97gjm.cfd^
 ||znbgaspigycyc.space^
@@ -46734,6 +46970,7 @@
 ||alpinedrct.com^$popup
 ||alternads.info^$popup
 ||alternatewavyrid.com^
+||alveolicrossed.click^
 ||alvsymqiclvac.online^
 ||alyfdrzipjquz.online^
 ||alzilcohddyyx.online^
@@ -46745,6 +46982,7 @@
 ||amqsguelufxcb.online^
 ||amtdtoltxlfwo.online^
 ||amusementmorning.com^
+||amuykaaukmxfd.online^
 ||amveojmbffpma.online^
 ||amygbowtjjzah.online^
 ||amzystkjjhfdz.online^
@@ -46837,6 +47075,7 @@
 ||avkauywgzdxlx.online^
 ||avredpzsensto.online^
 ||avsfppmelmkzr.online^
+||awaoksycnmboc.online^
 ||awbqcllwwggff.online^
 ||awdddntkckatv.online^
 ||awecrptjmp.com^$popup
@@ -47042,8 +47281,10 @@
 ||bqptdcceaoeam.online^
 ||bqqwgpnffgvfbqu.rest^
 ||bqulkluzienpw.online^
+||bqumieamcdzuo.online^
 ||braamdsbatlfj.online^
 ||brdjoupapcilx.online^
+||brgnarbvnjwsa.online^
 ||brightcloudridge.com^
 ||brightforesthill.com^
 ||briizhibgpbkb.online^
@@ -47258,6 +47499,7 @@
 ||cnkhbmbdmoxpj.online^
 ||cnrsyxxkcjlor.online^
 ||cnuhkohusuwsn.online^
+||cnxquqrhrpoyn.online^
 ||code.geonamebase.com^
 ||coerautsbdfpg.online^
 ||coesnugglyshilh.cyou^
@@ -47330,6 +47572,7 @@
 ||crmpt.livejasmin.com^
 ||croakglanceskier.com^
 ||crqohlrqgmefu.online^
+||crttjyruaggmx.online^
 ||crtznwsuivbvt.online^
 ||cruel-love.com^$popup
 ||crwlmdpzabosr.online^
@@ -47517,6 +47760,7 @@
 ||djeletflauukt.online^
 ||djibjamowntzl.online^
 ||djlhiuwpvqwyf.online^
+||djmkvbxqfhzwq.online^
 ||djpgwdcspfixy.online^
 ||djqeyfmaqkvoo.online^
 ||djtciijwpgrxx.online^
@@ -47644,6 +47888,7 @@
 ||eagyippfwjizf.online^
 ||eajzmygfeyoxg.online^
 ||ealvusnyonhwy.online^
+||earkfyfpgqppo.online^
 ||eatibrutdmzdt.online^
 ||eatljtfoutptu.online^
 ||eavesdropbogusye.com^
@@ -47724,6 +47969,7 @@
 ||ekzwoygfoevjf.online^
 ||ekzyqldtqnnth.online^
 ||elarekcrmtoed.online^
+||elastic-campaign.pro^
 ||elbqvcoqdsido.online^
 ||eldxuekoegvnd.online^
 ||elegantboulevard.com^
@@ -47823,6 +48069,7 @@
 ||evrlbehgntzaz.online^
 ||evwiismsmecdr.online^
 ||evydkddccddiw.online^
+||ewgmavozrcktr.online^
 ||ewocfzopcctsw.online^
 ||ewogloarge.com^$popup
 ||ewtivoqxdqmta.online^
@@ -47851,6 +48098,7 @@
 ||eytrijnihxqnx.online^
 ||eyvsrixrzszkl.online^
 ||eywfrgacrxglz.online^
+||eywiwuhxrfdnb.online^
 ||eyyhsmsvymolw.online^
 ||ezacbjalzjvrb.online^
 ||ezcgojaamg.com^$popup
@@ -47867,6 +48115,7 @@
 ||fantasticclosing.com^
 ||farjzgvholkpr.online^
 ||favigirningnonly.cfd^
+||fbmwheiqbhcat.online^
 ||fbrojczjqlcxh.online^
 ||fbrrykbaakuze.online^
 ||fbzqfomrzgudj.online^
@@ -47879,6 +48128,7 @@
 ||fdueqkflucika.online^
 ||fdvdsaixfridm.online^
 ||febihiaseubuc.online^
+||fecykbgxnoelp.online^
 ||fedhjihhllyfy.online^
 ||fefupklsamwme.online^
 ||fehywszbbvlpr.online^
@@ -48017,6 +48267,7 @@
 ||ftwftsvmssggs.online^
 ||ftwoillkuvcjs.online^
 ||fuclctdrjcvhs.online^
+||fuclqfqlpaptm.online^
 ||fumestealwilfrid.com^
 ||furgppujqwmwh.online^
 ||furiousexpansion.com^
@@ -48048,6 +48299,7 @@
 ||fxpzspnmdyduo.online^
 ||fxthmytghvvrx.online^
 ||fxzbgdweisumj.online^
+||fykypuwvthzxr.online^
 ||fynteqdwryfvo.online^
 ||fyqvlsvraskhk.online^
 ||fyyakrzubolls.online^
@@ -48099,6 +48351,7 @@
 ||gdsavcfiitlxs.online^
 ||gdxledmzqcpyz.online^
 ||gdyfoedcfpusk.online^
+||gebskcudtgsnr.online^
 ||gebxdxwenmkbr.online^
 ||geenvqqqccffg.online^
 ||geetecrlxnygu.online^
@@ -48122,6 +48375,7 @@
 ||ggbetpromo.com^$popup
 ||ggifutcilvsbb.online^
 ||ggiscozcogsga.online^
+||ggktchaobfguc.online^
 ||ggoewkwxdjqqi.online^
 ||ggpkyvsokroop.online^
 ||ggrymktmbbauf.online^
@@ -48251,6 +48505,7 @@
 ||gtuxvjpwgyzob.online^
 ||gtyenqlhhinew.online^
 ||gtzjkxdwrglzj.online^
+||guapenarestore.click^
 ||guardeddirection.com^
 ||gudeyzcpsvial.online^
 ||guecqeemconot.online^
@@ -48268,6 +48523,7 @@
 ||gvdxudyoswyfp.online^
 ||gvixyvsnwozsr.online^
 ||gvsbtyngvsmoe.online^
+||gvspfgzpldioj.online^
 ||gvwzokdttbsnj.online^
 ||gvyrxseoqvugu.online^
 ||gvzdiuftzjhtq.online^
@@ -48466,6 +48722,7 @@
 ||huavdntfzhprm.online^
 ||hugregregy.pro^$popup
 ||huhccdiporzzp.online^
+||humbleactgeneris.cfd^
 ||humbleparticular.com^
 ||humpingtonight.click^
 ||humxmqufynypq.online^
@@ -48642,6 +48899,7 @@
 ||inkfeedmausoleum.com^
 ||inkgqazdeedke.online^
 ||inklaotqejnmh.online^
+||inkrootcurring.click^
 ||inopportunefable.com^
 ||inpagepush.com^$popup
 ||inplbvbxtlpnu.online^
@@ -48863,6 +49121,7 @@
 ||jpzdaanhktgiu.online^
 ||jqatvpsdmuetf.online^
 ||jqchmauxbwkru.online^
+||jqdwqvjhzrssm.online^
 ||jqhdonugbkmfo.online^
 ||jqigbwwsqscnl.online^
 ||jqlrrfgqthdvn.online^
@@ -48972,6 +49231,7 @@
 ||kekmwvqrrexim.online^
 ||kelewverfsrbr.online^
 ||kelfnfabbwugq.online^
+||kepubckokzzgb.online^
 ||ker2clk.com^$document
 ||kernelstubulet.click^
 ||kesirxefkvpeb.online^
@@ -49011,6 +49271,7 @@
 ||kistopctxrvar.online^
 ||kiumqkkamhgeq.online^
 ||kivkmopakxkwo.online^
+||kivtuctzgxnrm.online^
 ||kiwoejaeqyyjx.online^
 ||kiyfzrkgevxcc.online^
 ||kjctsxcqsevth.online^
@@ -49217,6 +49478,7 @@
 ||lhomwfgowxomh.online^
 ||lhskppletqwja.online^
 ||lhwzlbqjxcvaj.online^
+||lhytwyfqpnivg.online^
 ||lianmen1.joyyang.com^
 ||libertycoinsdrew.com^
 ||liberummorphoyet.cfd^
@@ -49246,6 +49508,7 @@
 ||ljzwuvseqsecn.online^
 ||lkadhbifkzvtt.online^
 ||lkcfyglveryvl.online^
+||lkchhakmezxiz.online^
 ||lkcpqdfwlogsq.online^
 ||lkeqdkckbgnbf.online^
 ||lkigekxdsgzkz.online^
@@ -49546,6 +49809,7 @@
 ||mugvqlryqdtcq.online^
 ||muiiiwbdzkyvc.online^
 ||mujrtojiwpwjx.online^
+||mukwyxqfcsllp.online^
 ||multiplication29.top^
 ||munbfoeocuheu.online^
 ||mundanepollution.com^
@@ -49560,6 +49824,7 @@
 ||mvmrcygtoadgz.online^
 ||mvovblzjltyec.online^
 ||mvrftrpxfxmac.online^
+||mvsqbunstnmrw.online^
 ||mvygzjxwwzcvd.online^
 ||mwllnmobmruyj.online^
 ||mwnawoazqkejo.online^
@@ -49606,6 +49871,7 @@
 ||nawchbfbzqaxg.online^
 ||nbbpynkclbynx.online^
 ||nbdgqzqexcpvn.online^
+||nbdxaikzioupr.online^
 ||nbhohrknitzvk.online^
 ||nbhvaqybazipu.online^
 ||nbvcsyjsoojpd.online^
@@ -49764,6 +50030,7 @@
 ||ntreqriypgoef.online^
 ||ntrftrksec.com^$popup
 ||ntrqaqxiqwcug.online^
+||ntvzisezaubmi.online^
 ||nubfhfikrpdnw.online^
 ||nuisancesequence.com^
 ||nulkloxdolyss.online^
@@ -49966,6 +50233,7 @@
 ||oqkbvcvsokqjc.online^
 ||oqladzzieevrm.online^
 ||oqmjiikaoomyy.online^
+||oqornfpbejosy.online^
 ||oqqaagrfdsaxu.online^
 ||oquqydaouhgyb.online^
 ||oquxhktbqevfj.online^
@@ -50131,6 +50399,7 @@
 ||pgpuonqjgfcdg.online^
 ||pgshkzyqxqjjb.online^
 ||pgsivjmpdmjpu.online^
+||pgsjrrnudiige.online^
 ||pgsoloddwczpn.online^
 ||pgzmbkdavgilh.online^
 ||pharmacycoercive.com^
@@ -50328,6 +50597,7 @@
 ||q8ntfhfngm.com^$popup
 ||qaeadnlcctjvh.online^
 ||qamrajywditki.online^
+||qamrhjeeaacwp.online^
 ||qanbzrgbcafeo.online^
 ||qansqnbflheqn.online^
 ||qanwfsrmvcoco.online^
@@ -50443,6 +50713,7 @@
 ||qrjinshubdrmr.online^
 ||qrltespsgkbsl.online^
 ||qrmfmgsagyono.online^
+||qrmzxgkbtetaa.online^
 ||qruaioyiygwvo.online^
 ||qsblhhfngvrau.online^
 ||qsgjcqiqhaiad.online^
@@ -50486,6 +50757,7 @@
 ||qxwbklgpiftho.online^
 ||qxyvvfwjiqonx.online^
 ||qybratedbxyac.online^
+||qyogfjwclykqm.online^
 ||qypgnzjkoawpe.online^
 ||qypqafuymygkj.online^
 ||qysynzovbduzh.online^
@@ -50519,6 +50791,7 @@
 ||rbjixtnbjdcnd.online^
 ||rbttmtauvcnpb.online^
 ||rcjqzugspmife.online^
+||rclkddreghqqh.online^
 ||rcqeeybtrarwv.online^
 ||rcvbtrhsuweuj.online^
 ||rcvvkdxkzimii.online^
@@ -50535,6 +50808,7 @@
 ||reckless-country.com^
 ||reconditerespect.com^
 ||recreationducked.com^
+||redcnzgpoyvlm.online^
 ||redirecthitnspin.com^
 ||redmx.cn^$third-party
 ||redughailedlythe.cfd^
@@ -50591,6 +50865,7 @@
 ||rilsozgcmtyio.online^
 ||rinwcijqsjzci.online^
 ||riqunamcnaqaz.online^
+||rirrvdesdjafh.online^
 ||risingshadewhite.com^
 ||riskaudioblinked.com^
 ||riwnccdialbrm.online^
@@ -50877,6 +51152,7 @@
 ||solarislabyrinth.com^
 ||solitudeelection.com^
 ||somainpdeirit.online^
+||sonshipcrabier.click^
 ||sontfbmuqonzf.online^
 ||sophisticatedpin.com^
 ||soucvnbylfpxu.online^
@@ -51274,6 +51550,7 @@
 ||ucqphyuqskvqo.online^
 ||ucuumhsxenzwq.online^
 ||ucwypnemwclwd.online^
+||udgxuhjdkjsnd.online^
 ||udotvggjikvyr.online^
 ||udppercfezmis.online^
 ||ueaczqcyrvval.online^
@@ -51344,6 +51621,7 @@
 ||unaccountablepie.com^
 ||unarmedtriumphal.com^
 ||unbesotdyingly.click^
+||unbushvarefrizzy.cfd^
 ||uncadyaewiajd.online^
 ||unconsciousseize.com^
 ||understatedplace.com^
@@ -51455,6 +51733,7 @@
 ||v2.dakang-energy.com^
 ||v26onz7p25v88hju.cfd^
 ||v6rxv5coo5.com^$popup
+||v77yjwi1bu9nr1fz.cfd^
 ||vabtbjzuwbzki.online^
 ||vaguelyspecialty.com^
 ||vakesskiaxvho.online^
@@ -51644,6 +51923,7 @@
 ||vxzmrvmaugiuf.online^
 ||vyhxgozjtaxyc.online^
 ||vyilmellyqbfs.online^
+||vykvolrvsqeno.online^
 ||vynvpkurjcsef.online^
 ||vyragdxymcqtw.online^
 ||vyujbfrknksjg.online^
@@ -51768,6 +52048,7 @@
 ||wkkfypqwrmgud.online^
 ||wklmyjveuvlyf.online^
 ||wknzhduxctbep.online^
+||wlfrlhtjdibif.online^
 ||wljmjoptxcish.online^
 ||wlrfslurmqjzj.online^
 ||wlruwxopzwspw.online^
@@ -51950,6 +52231,7 @@
 ||xjsgturadzcgo.online^
 ||xjvuluvmtluxt.online^
 ||xjxtwlgfaopkp.online^
+||xkcuyldfvfxey.online^
 ||xkfygwyqbecbr.online^
 ||xkiinympgstgd.online^
 ||xkmxxgroronzy.online^
@@ -52071,6 +52353,7 @@
 ||ycabzuutwyjqh.online^
 ||ycawzjpzbzgvl.online^
 ||ycgobfvjtgbjk.online^
+||yclosetjlffru.online^
 ||ycoxikgxkmddm.online^
 ||ycpyogsrcovxq.online^
 ||ycstajztzoyiu.online^
@@ -52165,6 +52448,7 @@
 ||ypyryrauhherr.online^
 ||ypztqlsweclfp.online^
 ||yqbbainsbsqmb.online^
+||yqdrqodsptkpq.online^
 ||yqgyfmjmtnace.online^
 ||yqhzzrmwbdgxo.online^
 ||yqodrnkoyvkal.online^
@@ -52243,6 +52527,7 @@
 ||zaxxigefrdixn.online^
 ||zbcnfjuttikis.online^
 ||zbtsrmgjkztyp.online^
+||zbvdptpwrkwkc.online^
 ||zbzfzftwtifyv.online^
 ||zbzgicdslmeoj.online^
 ||zcfkamumyzzle.online^
@@ -52480,6 +52765,7 @@
 ||abxxbixzzbbjq.website^
 ||acceptablereality.com^
 ||acevupgymfcdc.website^
+||acgjrbujxaekj.website^
 ||acictsjxqbsob.website^
 ||acidcostunnatural.com^
 ||acktihkhdeswy.website^
@@ -52707,6 +52993,7 @@
 ||attributedrelease.com^
 ||attrqqbnbjxkg.website^
 ||atubryjsbface.website^
+||atvzlrwhmedpm.website^
 ||atzonebd.com^$document
 ||auctionr.org^$document
 ||audhwnmaanyqg.website^
@@ -52876,6 +53163,7 @@
 ||brpkcyantouos.website^
 ||brqxtydteljet.website^
 ||brtirluihryud.website^
+||brufhofuqssqt.website^
 ||brxqlwrzcpcvx.website^
 ||bs-adserver.b-cdn.net^
 ||bsigxzskaybsw.website^
@@ -52912,6 +53200,7 @@
 ||bwqpdvvcxuzwi.website^
 ||bwrlnmpgstsel.website^
 ||bwvgtmxrqmkwv.website^
+||bwvyoobfpexdx.website^
 ||bxhnjzyusvery.website^
 ||bxkhoojkyzdbn.website^
 ||bxlooftejvbac.website^
@@ -53011,6 +53300,7 @@
 ||ckiqxrqwnavqt.website^
 ||ckojnyfrzwpcs.website^
 ||ckraeblqhqleo.website^
+||cktgefvxmimxj.website^
 ||clagsazidosnagger.cfd^
 ||clammyendearedkeg.com^
 ||clbanners16.com^$popup
@@ -53020,12 +53310,14 @@
 ||cligighvurxfv.website^
 ||clixco.in^$third-party
 ||clka.bondagevalley.cc^
+||clkhryrngtxjz.website^
 ||clkmg.com^$third-party
 ||clldirectasianew.club^
 ||clmcbgttfttef.website^
 ||cloudy-inevitable.pro^
 ||cltnopjcmaxkj.website^
 ||cluep.com^$third-party
+||clwxvbwqpflqg.website^
 ||cmiupqlouwnnw.website^
 ||cmmrlbbmvxrky.website^
 ||cmmwpkihpyefy.website^
@@ -53068,6 +53360,7 @@
 ||cpacrack.com^$document
 ||cptrafpiqpvzs.website^
 ||cpufcccvnbyvo.website^
+||cqlttggpfaowq.website^
 ||cqnlzauhxcdkl.website^
 ||cqorwjtsurysk.website^
 ||craaledcamistutu.qpon^
@@ -53093,6 +53386,7 @@
 ||crustdisagreeable.com^
 ||cryptowheel.net^$popup
 ||ctjhzfsbktyos.website^
+||ctoehwjubahya.website^
 ||cttnmjpplccxm.website^
 ||ctzzirfslkvcv.website^
 ||cujgqmnqwsgjt.website^
@@ -53287,6 +53581,7 @@
 ||dyrgnsavwbitk.website^
 ||dzgblqdbbjehb.website^
 ||dzgenrsxwnebu.website^
+||dzlcvcxzpvdyz.website^
 ||dzupgajxolrkb.website^
 ||e67repidwnfu7gcha.com^
 ||ealmtiqryxpox.website^
@@ -53329,6 +53624,7 @@
 ||egomiogdopisd.website^
 ||egvmdcbddgial.website^
 ||ehclkqpxnvfqd.website^
+||ehncfgawzaafw.website^
 ||ehrzuogdhrida.website^
 ||ehszycpcxrskg.website^
 ||ehuhefrrpqjgp.website^
@@ -53470,6 +53766,7 @@
 ||fbdjpebrvocxf.website^
 ||fbfvlqsjqclep.website^
 ||fbmedia-ckl.com^$popup
+||fbnvcajhsrjvf.website^
 ||fbpqqxhfnryaf.website^
 ||fbwjqosoobucy.website^
 ||fbyopnuezvbvp.website^
@@ -53629,6 +53926,7 @@
 ||fybzuyvspginc.website^
 ||fyovqgkrvoiyo.website^
 ||fzhdplhkquaxj.website^
+||fzjwjndmrsger.website^
 ||fzltkaptycrlv.website^
 ||fzomznhnpgxee.website^
 ||fzsibfirjxbto.website^
@@ -53637,6 +53935,7 @@
 ||gaohnonowmxay.website^
 ||gapmeezmpklpd.website^
 ||gardeningcoercive.com^
+||gbewkuqywmngv.website^
 ||gbrorlauokmsq.website^
 ||gcbjctupujjsn.website^
 ||gchgticijsour.website^
@@ -53832,6 +54131,7 @@
 ||hgyaneeqozbcd.website^
 ||hhhrrcaljmtcw.website^
 ||hhtizkpobmaoo.website^
+||hhttnorbobjds.website^
 ||hicnwrwfphkyz.website^
 ||hicrqskneechm.website^
 ||hidyiieqhuahn.website^
@@ -53908,6 +54208,7 @@
 ||htkyyevpmjaja.website^
 ||htukmobukvkdi.website^
 ||htvrhfnjawzer.website^
+||huelessspyholemcg.cfd^
 ||huichkpqhbsxq.website^
 ||humiliatingregion.com^
 ||hundreddismayclaw.com^
@@ -53967,6 +54268,7 @@
 ||ieucnfzhxeedn.website^
 ||ievyixavnjwsf.website^
 ||iexgekxdoqlcn.website^
+||ifjwcirallqrx.website^
 ||ifpubjypijhkj.website^
 ||ifvrcwxxbmvoo.website^
 ||igarasatchelrutic.cfd^
@@ -54102,6 +54404,7 @@
 ||jbuegeejecfca.website^
 ||jbwcujtcmchoh.website^
 ||jbwj6158e9rbk2cru.cfd^
+||jbxdfwwnzxlnf.website^
 ||jcbnozxsotycs.website^
 ||jcdwjcetiikar.website^
 ||jcsubfkhazsil.website^
@@ -54206,6 +54509,7 @@
 ||jxiqoaszcfxve.website^
 ||jxtzwthmfqppv.website^
 ||jy135.com^$third-party
+||jyavhwyolfwon.website^
 ||jyjioxtadobac.website^
 ||jyjlhlfystctf.website^
 ||jypgjzagcphbd.website^
@@ -54593,6 +54897,7 @@
 ||mk8tghjxgcruxyobv.cfd^
 ||mkadujfywhxis.website^
 ||mkbuhgfgjoalj.website^
+||mkdsssrnbnqbj.website^
 ||mkrplsblistuf.website^
 ||mksjdsaxedndq.website^
 ||mkyafpcctqmyi.website^
@@ -54673,6 +54978,7 @@
 ||mxnlbdnvrkwht.website^
 ||mxxektnycqzwi.website^
 ||mxxyyultzqkuf.website^
+||myahwkxgcyhbi.website^
 ||mydailynewz.com^$popup
 ||mydudpwdtyimy.website^
 ||myeasetrack.com^$popup
@@ -54690,6 +54996,7 @@
 ||n61xupfken4ucmcu.rest^
 ||nachashentingtidy.cfd^
 ||nakdtuqfqomgj.website^
+||nakdwqlitwutc.website^
 ||nalwrqcaigdgu.website^
 ||namoxkofxrnyd.website^
 ||narwalsgirrkenai.qpon^
@@ -54762,6 +55069,7 @@
 ||nmluwlxnolamc.website^
 ||nmtjuybtnyuxi.website^
 ||nmusvkpcauldy.website^
+||nmyhrbizuxzmo.website^
 ||nngdtjuftbkzb.website^
 ||nnsmxsjxcybqb.website^
 ||nodntchkyhhrg.website^
@@ -54788,6 +55096,7 @@
 ||nrrlbysowstqt.website^
 ||nsdhgcvwfflsm.website^
 ||nsepelunpkhet.website^
+||nsjwxixpifvaa.website^
 ||nsmakurrecuhk.website^
 ||nster.net^$third-party
 ||nsultingcoe.net^$popup
@@ -54949,6 +55258,7 @@
 ||overconfidentfood.com^
 ||ovsaopbvoajdn.website^
 ||owbhiwlzojmpx.website^
+||owcblfqixcufl.website^
 ||owixyzasgmdgl.website^
 ||owqdkqshefhbi.website^
 ||oxldlxctnzyda.website^
@@ -55028,6 +55338,7 @@
 ||pilinehallingwat.cyou^
 ||pillowcynicalharm.com^
 ||pimqyurkdhekj.website^
+||pioehftjwwtqe.website^
 ||piovokqpethen.website^
 ||pitchedfurs.com^$popup
 ||pixoctopus.pixnet.net^
@@ -55079,6 +55390,7 @@
 ||ppwkgmwwqfytb.website^
 ||pqbjuufejlasa.website^
 ||pqdwrezlbjezz.website^
+||pqgowujqezaow.website^
 ||pqlrfrtotmzpt.website^
 ||pqoxdvmdndmfz.website^
 ||pqpockwufqgpf.website^
@@ -55094,6 +55406,7 @@
 ||prioritycucumbers.com^
 ||pristine-creative.com^
 ||prjlikkwstrkl.website^
+||prldklidtmvsg.website^
 ||prmtracking.com^$popup
 ||prnxeatalxwnt.website^
 ||probid.ai^$third-party
@@ -55160,6 +55473,7 @@
 ||qbltvdeqmrzxt.website^
 ||qbmxmuaifmpol.website^
 ||qbpkyvtnxslrk.website^
+||qbthbfpdefymx.website^
 ||qbyyhvlzxpuvg.website^
 ||qbzjwamdgxydg.website^
 ||qcfw7x3u9nrt9uc7.rest^
@@ -55191,6 +55505,7 @@
 ||qkcrfylskdedo.website^
 ||qkqaqyoomazgs.website^
 ||qkweatlvlakfg.website^
+||qlbhirrcdfrjn.website^
 ||qlcmnszrrzdsp.website^
 ||qlhbogdkshotr.website^
 ||qljytcmigkfxc.website^
@@ -55236,7 +55551,9 @@
 ||qvrnatsauhini.website^
 ||qvscbfsycupgc.website^
 ||qwodmzryxhtss.website^
+||qwrkyertcfbvl.website^
 ||qwskjvlutemqg.website^
+||qwvcsbkbuglvz.website^
 ||qwwrqxlbplpws.website^
 ||qxahfqzzbrvaa.website^
 ||qxegmarewnmgn.website^
@@ -55248,6 +55565,7 @@
 ||qyvhjpwkyxlsp.website^
 ||qyziucbiuyfac.website^
 ||qyzqivswtpxff.website^
+||qzexistkupifp.website^
 ||qzizvxzcdvxnd.website^
 ||qzssqgtjrjmvu.website^
 ||qzvtzfebmeleg.website^
@@ -55528,6 +55846,7 @@
 ||sixft-apart.com^$popup
 ||sjadkbbvcmdfd.website^
 ||sjiuevumbyiir.website^
+||sjrrdyvivnkai.website^
 ||sjtkslckkotyj.website^
 ||sjtqduaggooyp.website^
 ||sjxctpzzjoxdw.website^
@@ -55543,6 +55862,7 @@
 ||slfpu.com^$third-party
 ||slifpzvyfomsp.website^
 ||slmpjaeljsjkt.website^
+||slobsgraftredely.cyou^
 ||slopepointlesstin.com^
 ||slowlyfocuseddose.com^
 ||slpineexyksjm.website^
@@ -55582,6 +55902,7 @@
 ||soylrpvbnwrua.website^
 ||sozlsiexijubh.website^
 ||soznlghtktitc.website^
+||soztljfmpnhsp.website^
 ||spcfqmlodyqoh.website^
 ||special-offers.online^
 ||specific-property.pro^
@@ -55670,6 +55991,7 @@
 ||sync.gsyndication.com^
 ||synccora.com^$document
 ||syndicatedsearch.goog^
+||synwnhygzwnvn.website^
 ||systemleadb.com^$popup
 ||sywijqrehycts.website^
 ||szcipilourzpu.website^
@@ -55700,6 +56022,7 @@
 ||tblsbzfxvamuk.website^
 ||tcgtjqvnxvjot.website^
 ||tcpglvrgiaezc.website^
+||tcsoxnjvhrizn.website^
 ||tcxjkoekoqvkj.website^
 ||tcxoatcplzqai.website^
 ||tdkaapcziaoty.website^
@@ -55776,6 +56099,7 @@
 ||toblog.ctobsnssdk.com^
 ||toddlecausebeeper.com^
 ||tolaneicesnaether.cfd^
+||tombletgangessice.cfd^
 ||tooibkwmdhtdi.website^
 ||top-best.com^$document
 ||topcreativeformat.com^
@@ -55994,6 +56318,7 @@
 ||uxirxhplkjpke.website^
 ||uxoanimebvoln.website^
 ||uxpjzndoedoha.website^
+||uxrjwjxpteefu.website^
 ||uygpvztdwrjcu.website^
 ||uyjhzkltcwfnv.website^
 ||uyvsoydxgzhnq.website^
@@ -56041,6 +56366,7 @@
 ||veterancommentary.com^
 ||vetofellowshipfly.com^
 ||vfgta.com^$third-party
+||vfokhxiptwdpx.website^
 ||vfsjkejgsjhhp.website^
 ||vgbvqutapetpb.website^
 ||vgutxnvrwydey.website^
@@ -56075,6 +56401,7 @@
 ||vjrjvojuxlkhc.website^
 ||vklwhznqazlgl.website^
 ||vkpwnuxlgtepw.website^
+||vlcxzfozsiwhn.website^
 ||vlkvviufipfsw.website^
 ||vloxhazxibons.website^
 ||vlsofuzczfmqz.website^
@@ -56095,6 +56422,7 @@
 ||vordwtoyptrxf.website^
 ||vosdgzthzejqr.website^
 ||vosnbtvyzspne.website^
+||vouqjlvekomwi.website^
 ||vowthreehilarious.com^
 ||voyagedearanatomy.com^
 ||voyjmpyrweccq.website^
@@ -56266,6 +56594,7 @@
 ||www.baidumanager.club^
 ||wwwpromoter.com^$popup
 ||wxcpjtdrckkld.website^
+||wxfjvunmffdio.website^
 ||wxtuiqwvpfoap.website^
 ||wxzpeizldnupa.website^
 ||wyebbkxinxgud.website^
@@ -56285,6 +56614,7 @@
 ||xbjzqknhajwyw.website^
 ||xbosvsupnbtzx.website^
 ||xbozdbithuwgq.website^
+||xbzoiljwuzlpf.website^
 ||xcazgiktebquy.website^
 ||xcbaaofcfwrhc.website^
 ||xcdizpnjkxwsc.website^
@@ -56319,6 +56649,7 @@
 ||xhxqxgxcbdpsx.website^
 ||xhzlgrectlvsp.website^
 ||xiailvhqrdoml.website^
+||xidmbgigfwiwk.website^
 ||xidxktydwzica.website^
 ||xiictvbnhmqnp.website^
 ||ximit8023.maijijo.com^
@@ -56380,6 +56711,7 @@
 ||xvbqcjcztyipn.website^
 ||xvfihpbojtftl.website^
 ||xviggvimgldin.website^
+||xvjucbuxxddal.website^
 ||xvpmuzwizasip.website^
 ||xvrrjdgregofk.website^
 ||xvyaytgqrduup.website^
@@ -56423,6 +56755,7 @@
 ||yeszrgtanxjup.website^
 ||yevvzltyoxbuy.website^
 ||yfczyarvhkfbw.website^
+||yflzkeglahaxp.website^
 ||yfqnujpniizil.website^
 ||yfsnorpbhiejq.website^
 ||yfswcwcrmslwb.website^
@@ -56456,6 +56789,7 @@
 ||yksalenlqmlto.website^
 ||ykubfwztpzpvg.website^
 ||ykvlhxlrdqzjw.website^
+||ykvnnpnblexxg.website^
 ||ykworxcmwijsf.website^
 ||ykxtoxlxxzyij.website^
 ||ykyilollgkexy.website^
@@ -56467,11 +56801,13 @@
 ||yllix.com^$third-party
 ||ylqreltdrixef.website^
 ||yluxevvjtbbzj.website^
+||ylvtmrlt6fe7hi5nh.cfd^
 ||ym7reenipl9xngnyp.cfd^
 ||ymdqjgiecsdds.website^
 ||ymesagmvlgiuo.website^
 ||ymugyzcfjvyrv.website^
 ||ymwgrmpsicymv.website^
+||ynfcjgnrtztgl.website^
 ||ynlucjumrddkg.website^
 ||ynstnotkjxfmf.website^
 ||yobrfvmtaqrxe.website^
@@ -56659,6 +56995,7 @@
 ||24-sportnews.com^$popup
 ||24affiliates.com^$popup
 ||2qj7mq3w4uxe.com^$popup
+||311zkjr1zk4n4oeph.rest^
 ||333pzfiqk2tm5k7pvr.cfd^
 ||34vyxxb3rnnxnwq2x.rest^
 ||360ads.com^$third-party
@@ -57368,6 +57705,7 @@
 ||linkredirect.biz^$popup
 ||liondolularhenewre.com^
 ||liqwid.net^$third-party
+||lisperaiverssecpar.cfd^
 ||livexxx.me^$third-party
 ||livezombymil.com^$popup
 ||logservice.hicloud.com^
@@ -57633,6 +57971,7 @@
 ||rackedscurfcarrizo.cfd^
 ||radiantvalerelieve.com^
 ||rageagainstthesoap.com^
+||rakegrossopterins.cyou^
 ||rapidinvoicebasket.com^
 ||rapturevirtueblake.com^
 ||rateantidotecandle.com^
@@ -57911,6 +58250,7 @@
 ||trustedzone.info^$popup
 ||trustx.org^$third-party
 ||try.opera.com^$document
+||tu6votbto55w4z59m.rest^
 ||tundrafolder.com^$popup
 ||tunefatigueclarify.com^
 ||twinrdengine.com^$popup
@@ -57934,6 +58274,7 @@
 ||unselfisheducation.com^
 ||untimely-promotion.com^
 ||unwantedkeelaccent.com^
+||unwetpantasdietic.cyou^
 ||upcomingperusehike.com^
 ||updatephone.club^$popup
 ||upgrade.xl9.xunlei.com^
@@ -57948,6 +58289,7 @@
 ||utopicmobile.com^$popup
 ||vagaryeburinnidary.cfd^
 ||vasstycom.com^$document
+||vby357tugebu66y3h.rest^
 ||vegetableamusement.xyz^
 ||velatekanjiforwake.cfd^
 ||vengeful-egg.com^$popup
@@ -57964,6 +58306,7 @@
 ||vogozae.ru^$third-party
 ||voluumtrk.com^$document
 ||vomitsaschernerka.cyou^
+||vrowswhatnotkermis.cfd^
 ||vulnerablecognomen.com^
 ||waistburnsvisiting.com^
 ||waistcoataskeddone.com^
@@ -58139,6 +58482,7 @@
 ||adxpose.com^$third-party
 ||adz2you.xyz^$third-party
 ||aeeg5idiuenbi7erger.com^
+||aerobeefartsmiching.cfd^
 ||aesopicchevalabbaye.cfd^
 ||affifix.com^$third-party
 ||affiliatemembership.com^
@@ -58275,6 +58619,7 @@
 ||btserve.com^$third-party
 ||buccaldamnumsnooks.qpon^
 ||buffetaccommodating.com^
+||bufingarribes.com^$popup
 ||buggingshovesthatch.cfd^
 ||buggykinoosdogfish.cyou^
 ||bunkosmusterpuisny.cyou^
@@ -58493,6 +58838,7 @@
 ||exitbee.com^$third-party
 ||exitusboxtreemapper.cfd^
 ||expandsbathingyork.cyou^
+||expedererootbaalim.cyou^
 ||exposuretigerphilip.com^
 ||extinguishbethpasta.com^
 ||facilitatebreakfast.com^
@@ -58542,6 +58888,7 @@
 ||fundamentalobjected.com^
 ||fundsruffianfollows.com^
 ||futuristicapparatus.com^
+||gaffersarieskillock.cfd^
 ||galaxypush.com^$document
 ||galeindelicatedrove.com^
 ||gamecps.com^$third-party
@@ -58601,6 +58948,7 @@
 ||highperformancegate.com^
 ||hilltopads.net^$document
 ||hintbreakfastrather.com^
+||hirplesasnortprise.cyou^
 ||histats.com^$third-party
 ||hlstlyy.com^$third-party
 ||hmtoday.com^$third-party
@@ -58765,6 +59113,7 @@
 ||maxiadv.com^$third-party
 ||mbreviewer.com^$document
 ||mdmexclusives.com^$popup
+||mealilykammeunewing.cfd^
 ||measurenotepersonal.com^
 ||medalopenairtedious.com^
 ||mediacpm.pl^$third-party
@@ -58897,6 +59246,7 @@
 ||performverifyonward.com^
 ||perishauthorsharrow.com^
 ||perspectivebriefing.com^
+||phosphocambogecroze.cfd^
 ||photismdotherbiggah.cfd^
 ||phytateshagsphalanx.cfd^
 ||pilauthomistyapocks.cfd^
@@ -59043,6 +59393,7 @@
 ||screwdriverblizzard.com^
 ||scriptscalumnychirp.com^
 ||sdkconfig.ad.xiaomi.com^
+||searchapp.website^$popup
 ||searchsecurer.com^$popup
 ||secludefossilbummer.com^
 ||secureleadsrn.com^$popup
@@ -59236,6 +59587,7 @@
 ||usherjusticefalling.com^
 ||utterlyparoleslogan.com^
 ||uveitisabaffingine.cyou^
+||uvularhurrertittles.cfd^
 ||uzpxgfhwl3ejlegh1u4.cfd^
 ||vacancyconsiderably.com^
 ||vaccineverifyweaker.com^
@@ -59558,6 +59910,7 @@
 ||casino.betsson.com^$popup
 ||casketdropperregalia.com^
 ||catherndroumykamsins.cfd^
+||caubogeazumbreyakman.cfd^
 ||cdn.adur.top^$third-party
 ||cdnads.geeksforgeeks.org^
 ||ceasedroommateunseen.com^
@@ -59570,6 +59923,7 @@
 ||charitylingoreformer.com^
 ||cheatingagricultural.com^
 ||chequesjuddersearle.qpon^
+||childrendreami.com^$popup
 ||chinesecongressawake.com^
 ||chithemicherygasbags.cfd^
 ||chocolateluciusfight.com^
@@ -60287,6 +60641,7 @@
 ||snowdiminutionsponge.com^
 ||sobakenchmaphk.com^$popup
 ||socageharfangcobweb.qpon^
+||sockedplussesglycide.cfd^
 ||solaranalytics.org^$popup
 ||soperson.com^$third-party
 ||sovrandisorbsurpass.cyou^
@@ -60318,6 +60673,7 @@
 ||stuttercarrydoorbell.com^
 ||subsequenthysterical.com^
 ||substantialcarpenter.com^
+||suffetestoursmirled.cyou^
 ||supportpiousworkroom.com^
 ||surmiseloudlydriving.com^
 ||surnamesubqueryaloft.com^
@@ -60492,6 +60848,7 @@
 ||youqunjx.com^$third-party
 ||youradexchange.com^$popup
 ||zeropark.com^$third-party
+||zillionkebabprequel.cyou^
 ||zipcrypticbroadsheet.com^
 ||zollechidingseeding.cyou^
 ||zymominachierastrose.cfd^
@@ -61033,6 +61390,7 @@
 ||lby2kd27c.com^$third-party
 ||leads.api.autohome.com.cn^
 ||lecythicurransahmedi.cyou^
+||lehrmanhylomyssofties.cfd^
 ||lemonadds.com^$third-party
 ||leukomaplanishredroop.cfd^
 ||lifepromo.biz^$third-party
@@ -61410,6 +61768,7 @@
 ||trafficmagnates.com^$popup
 ||trafficman.io^$third-party
 ||trainerunpleasantrite.com^
+||traitsarrearssultone.cyou^
 ||trampsalmonsentiments.com^
 ||trebleswimmingbritish.com^
 ||tregetcroquethutchet.cyou^
@@ -61438,6 +61797,7 @@
 ||upperpotionspersonnel.com^
 ||utilizepitchedsurpass.com^
 ||utm-campaign.com^$document
+||utriculcagefulblabber.cfd^
 ||utterlyhourglassspent.com^
 ||uy2h2i6m84cv495t4erlr.cfd^
 ||valleyarmiessunflower.com^
@@ -61922,6 +62282,7 @@
 ||loli.io^$domain=kisssub.org
 ||lovecam.com.br^$third-party
 ||lucidityvinefrequently.com^
+||lunqzh6czeyzr12v619l7.rest^
 ||lyconery-readset.com^$popup
 ||m43ly4u7yfq4yx1kg1tnf2.cfd^
 ||m8hjt4bhchx7lcf2wy4qtk.cfd^
@@ -61944,6 +62305,7 @@
 ||metatrckpixel.com^$document
 ||methodcash.com^$third-party
 ||migrationannarequested.com^
+||milletscornifyflanker.cyou^
 ||misaimsbummalonutpick.cyou^
 ||mobiletracking.ru^$document
 ||mobshipspeisesmorsure.qpon^
@@ -62088,6 +62450,7 @@
 ||revmasters.com^$third-party
 ||rho3ihhlouug529z8eneu.rest^
 ||rhombusads.com^$third-party
+||riskaudioblinked.com^$popup
 ||rkgwzfwjgk.com^$third-party
 ||rollercoin.com^$third-party
 ||roobetaffiliates.com^$popup
@@ -62272,6 +62635,7 @@
 ||2023welcome.com^$third-party
 ||269xbvm9tm329bnz4eec6t7.cfd^
 ||2mdn.net^$~media,third-party
+||2mrqxlmwobx1et2nln3xig5.cfd^
 ||360playvid.info^$third-party
 ||3boys2girls.com^$subdocument
 ||4puzh1khwkuovbr9ipujmtf.cfd^
@@ -62514,6 +62878,7 @@
 ||g.shommaipl.com^$third-party
 ||g7yrkmeqnt832l6jyzwtuuu.cfd^
 ||game-clicks.com^$third-party
+||gamebassadors.network^$popup
 ||games.ifeng.com^$subdocument
 ||ganja.com^$popup,third-party
 ||garbageshallotsnowiness.com^
@@ -63604,6 +63969,7 @@
 ||xxxblackbook.com^$third-party
 ||xywz8jb7tymhnv98wxuwlnyj.cfd^
 ||yir788l7myrcivlyipj3glgr.cfd^
+||ymimi1p3by6ny1ogpb7tjlxh.cfd^
 ||yourdatelink.com^$third-party
 ||zhangyuyidong.cn^$third-party
 ||101303.xyz^$third-party,script
@@ -65080,6 +65446,7 @@
 ||xwfr7kepy8v3w2q98oixh2lxth.cfd^
 ||y5i8lhelpo28p9475yzglw5juq.cfd^
 ||yber.fourlaile.com^$third-party
+||yoi5bxipuoucw549w7iuvq5qjv.cfd^
 ||youradexchange.com^$third-party
 ||5kj3hr1gkif6v2bi5ju5bkylvhx.cfd^
 ||6park.com^$subdocument,badfilter
@@ -65893,6 +66260,7 @@
 ||dealhunt.com^$domain=androidauthority.com
 ||fuimg.com^$domain=678cn.com|cfzhushou.com
 ||geo.dailymotion.com^$script,domain=wol.gg
+||h1jphpfvn77fvttt2lte3zh65tym7erp6rv.rest^
 ||hotwire-widget.dailywire.com^$third-party
 ||huohuo1.huamuwo.com^$domain=knowbaike.com
 ||iframe.adultfriendfinder.com^$third-party
@@ -96021,12 +96389,11 @@ aust.cf,baidu.com,bilibili.com,bing.com,bing.net,chatglm.cn,csdn.net,douyin.com,
 waipian1.com,waipian2.com,waipian3.com,waipian4.com,waipian5.com,waipian7.com,waipian8.com,waipian10.com,waipian11.com,waipian12.com,waipian13.com,waipian14.com,waipian15.com,waipian16.com,waipian17.com,waipian18.com,waipian19.com,waipian20.com,waipian21.com,waipian22.com,waipian23.com,waipian24.com,waipian25.com,waipian26.com,waipian27.com,waipian28.com,waipian29.com,waipian30.com,waipian31.com,waipian32.com,waipian33.com,waipian34.com,waipian35.com,waipian36.com,waipian37.com,waipian38.com,waipian39.com,waipian40.com#$#a[href*=".umtrack.com/"] { position: absolute !important; left: -3000px !important; }
 waipian1.com,waipian2.com,waipian3.com,waipian4.com,waipian5.com,waipian7.com,waipian8.com,waipian10.com,waipian11.com,waipian12.com,waipian13.com,waipian14.com,waipian15.com,waipian16.com,waipian17.com,waipian18.com,waipian19.com,waipian20.com,waipian21.com,waipian22.com,waipian23.com,waipian24.com,waipian25.com,waipian26.com,waipian27.com,waipian28.com,waipian29.com,waipian30.com,waipian31.com,waipian32.com,waipian33.com,waipian34.com,waipian35.com,waipian36.com,waipian37.com,waipian38.com,waipian39.com,waipian40.com#$#.player-rm > a[target="_blank"] { position: absolute !important; left: -3000px !important; }
 youtube.com##body > ytd-app > #content.ytd-app.style-scope > ytd-page-manager#page-manager.ytd-app.style-scope > ytd-browse.ytd-page-manager.style-scope > ytd-two-column-browse-results-renderer.grid-disabled.grid.ytd-browse.style-scope > #primary.ytd-two-column-browse-results-renderer.style-scope > ytd-rich-grid-renderer.ytd-two-column-browse-results-renderer.style-scope > #contents.ytd-rich-grid-renderer.style-scope > ytd-rich-grid-row.ytd-rich-grid-renderer.style-scope > #contents.ytd-rich-grid-row.style-scope > ytd-rich-item-renderer.ytd-rich-grid-row.style-scope:has(> #content.ytd-rich-item-renderer.style-scope > ytd-ad-slot-renderer.ytd-rich-item-renderer.style-scope)
-8se.me,crxs.me,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga365.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh021.top,ssmh02365.top,wn01.cfd,wn01.lol,wn01.shop,wn011.top,wn01365.top,wn02.cfd,wn02.lol,wn02.shop,wn021.top,wn02365.top,xbookcn.org,xchina-cn.com,xchina.blog,xchina.co,xchina.com,xchina.fit,xchina.fun,xchina.ink,xchina.site,xchina.store,xchina.tv,xchina001.com,xchina001.site,xchina002.com,xchina002.comxchina.fun,xchina002.site,xchina003.com,xchina003.site#@#.adunit
-8se.me,crxs.me,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga365.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh021.top,ssmh02365.top,wn01.cfd,wn01.lol,wn01.shop,wn011.top,wn01365.top,wn02.cfd,wn02.lol,wn02.shop,wn021.top,wn02365.top,xbookcn.org,xchina-cn.com,xchina.blog,xchina.co,xchina.com,xchina.fit,xchina.fun,xchina.ink,xchina.site,xchina.store,xchina.tv,xchina001.com,xchina001.site,xchina002.com,xchina002.comxchina.fun,xchina002.site,xchina003.com,xchina003.site#@#.ad-banner
-8se.me,crxs.me,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga365.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh021.top,ssmh02365.top,wn01.cfd,wn01.lol,wn01.shop,wn011.top,wn01365.top,wn02.cfd,wn02.lol,wn02.shop,wn021.top,wn02365.top,xbookcn.org,xchina-cn.com,xchina.blog,xchina.co,xchina.com,xchina.fit,xchina.fun,xchina.ink,xchina.site,xchina.store,xchina.tv,xchina001.com,xchina001.site,xchina002.com,xchina002.comxchina.fun,xchina002.site,xchina003.com,xchina003.site#@#.advertisement
 twitter.com,x.com##div[data-testid="cellInnerDiv"]:has([data-testid="tweetText"]:has-text(/比我骚|没我好看|我的福|我福不黑|sao货|入身体|sao的很|她主页能打|没她骚|比她骚|(?:快手|抖音).{0,50}[（《].{4,8}[》）].{0,50}(?:牛[逼皮]|[像说是]AI|都忘了|[自紫][微薇畏慰]|审核|竟然|过审|[藏忍顶]不住|看[立爽]了|太[敢牛]了|直播间)|30\+.{0,50}(?:体制内|太[色瑟涩骚sao]).{0,50}(?:\@|顶不住)|(?:主人|爸爸)快来(?:领|找)我|(?:同城|附近).{0,50}(?:满足|草|操|艹|男大|女大|体育生|母狗)|喜欢我|颠勺|线下我就曰|线下骚货|(?:她好(?:瑟|色|骚|[Ss][Aa][Oo])|我不行了|刷了半天|就她的主页能打)|(?:小|母)狗(?:求|要|想|主人|爸爸|哥哥|抱抱|操|艹|草|抱走){2,}|推特\s*\@.{1,50}|法我|被法|滴滴|玩的就是[反返]差\s*\@|刚(?:分手|被|操|做|完|艹|草)想被(?:操|艹|草|爱)|有?万达广场附近的吗|谁来当我(?:主人|爸爸|狗狗|小狗|骚母狗)|pan\.(?:quark\.cn|xunlei\.com)|(?:drive\.uc|t)\.cn|体制内[的得]?.{3,8}[的得]很\s*\@|她太.{1,6}了.{0,50}我真顶不住\s*\@|晚上开课.{1,50}|有没有离[得的]近[得的]|比她(?:骚|好看)的没/i))
 airplaydirect.com,americaoutloud.com,bigeye.ug,completesports.com,cryptomining-blog.com,cryptoreporter.info,dotsauce.com,espnrichmond.com,flsentinel.com,forexmt4indicators.com,freedomhacker.net,gamblingnewsmagazine.com,gameplayinside.com,goodcarbadcar.net,kenyabuzz.com,kiwiblog.co.nz,mature.community,mature.mom,mauitime.com,milf.community,milf.mom,milf.plus,milf.sexy,mkvcage.com,movin100.com,mycolumbuspower.com,naijaloaded.com.ng,newzimbabwe.com,onislandtimes.com,ouo.press,pornhub.com,punchng.com,reviewparking.com,robhasawebsite.com,sacobserver.com,seguintoday.com,sports.sexy,themediaonline.co.za,theolivepress.es,therep.co.za,thewillnigeria.com,tntribune.com,wantedinafrica.com,wantedinrome.com,wschronicle.com##img[width="300"]
-8se.me,99mh.men,99xmh.top,crxs.me,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.top,htmanga2.top,htmanga3.top,htmanga4.top,htmanga5.top,ssmh01.top,ssmh02.top,wn01.cc,wn01.cfd,wn01.ru,wn01.uk,wn02.cc,wn02.cfd,wn02.ru,wn02.uk,wn03.cc,wn03.cfd,wn03.ru,wn03.uk,wn04.cc,wn04.ru,wn04.uk,wn05.cfd,wn05.uk,wn07.cfd,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,xbookcn.org,xchina-cn.com,xchina.blog,xchina.co,xchina.com,xchina.fit,xchina.fun,xchina.ink,xchina.site,xchina.store,xchina.tv,xchina001.com,xchina001.site,xchina002.com,xchina002.comxchina.fun,xchina002.site,xchina003.com,xchina003.site#@#.ads
+8se.me,crxs.me,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga365.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh021.top,ssmh02365.top,wn01.cfd,wn01.lol,wn01.shop,wn011.top,wn01365.top,wn02.cfd,wn02.lol,wn02.shop,wn021.top,wn02365.top,wncomic.shop,wngallery.shop,xbookcn.org,xchina-cn.com,xchina.blog,xchina.co,xchina.com,xchina.fit,xchina.fun,xchina.ink,xchina.site,xchina.store,xchina.tv,xchina001.com,xchina001.site,xchina002.com,xchina002.comxchina.fun,xchina002.site,xchina003.com,xchina003.site#@#.adunit
+8se.me,crxs.me,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga365.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh021.top,ssmh02365.top,wn01.cfd,wn01.lol,wn01.shop,wn011.top,wn01365.top,wn02.cfd,wn02.lol,wn02.shop,wn021.top,wn02365.top,wncomic.shop,wngallery.shop,xbookcn.org,xchina-cn.com,xchina.blog,xchina.co,xchina.com,xchina.fit,xchina.fun,xchina.ink,xchina.site,xchina.store,xchina.tv,xchina001.com,xchina001.site,xchina002.com,xchina002.comxchina.fun,xchina002.site,xchina003.com,xchina003.site#@#.ad-banner
+8se.me,crxs.me,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga365.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh021.top,ssmh02365.top,wn01.cfd,wn01.lol,wn01.shop,wn011.top,wn01365.top,wn02.cfd,wn02.lol,wn02.shop,wn021.top,wn02365.top,wncomic.shop,wngallery.shop,xbookcn.org,xchina-cn.com,xchina.blog,xchina.co,xchina.com,xchina.fit,xchina.fun,xchina.ink,xchina.site,xchina.store,xchina.tv,xchina001.com,xchina001.site,xchina002.com,xchina002.comxchina.fun,xchina002.site,xchina003.com,xchina003.site#@#.advertisement
 13xsw.com,1dm9.cc,1qxs.com,295yhw.com,58xs.io,adm11.com,biquge77.net,cbh1.cc,cbh2.cc,cbh3.cc,cbh5.cc,cdm7.cc,dm789.com,dongmandaquan.vip,drmh2.com,fcdem.cc,fcdm77.cc,fcfan.cc,fcmv.cc,hahays.com,hjtv.cc,hjtv2.cc,hjw1.cc,hjw2.cc,huaduys.cc,huaduzy.org,ifana.buzz,ifana.cc,ifana.com,ifana.live,ifana.xyz,judywatt.com,kanxiwa.com,koweer.com,mjtt1.cc,nnyy.pro,ore-sama.net,renqixiaoshuo.net,shenma.cc,shenma4.cc,smxiaoshuo.net,speechhearing.net,wedm3.com,wokanxi.com,wumtt.org,xcmv.cc,xddxsw.app,xddxsw.com,xddxsw.net,xl01.com.de,xl02.com.de,xl03.com.de,xl05.com.de,xlys.me,xlys02.com,xlys03.com,xlys05.com,yh-dm.com,yhdm28.com,yhta.cc,yhta.com,yhtg.cc,yhtg.live,yinghua.im,yinghua14.com,yinghuadm.cn,yinghuadongman.one,zhenbuka.cc##+js(rmnt, script, Date.parse\(new Date\(\))
 google.ac,google.ae,google.at,google.be,google.bg,google.by,google.ca,google.ch,google.cl,google.co.id,google.co.il,google.co.in,google.co.jp,google.co.ke,google.co.kr,google.co.nz,google.co.th,google.co.uk,google.co.ve,google.co.za,google.com,google.com.ar,google.com.au,google.com.br,google.com.co,google.com.ec,google.com.eg,google.com.hk,google.com.mx,google.com.my,google.com.pe,google.com.ph,google.com.pk,google.com.py,google.com.sa,google.com.sg,google.com.tr,google.com.tw,google.com.ua,google.com.uy,google.com.vn,google.cz,google.de,google.dk,google.dz,google.ee,google.es,google.fi,google.fr,google.gr,google.hr,google.hu,google.ie,google.it,google.lt,google.lv,google.nl,google.no,google.pl,google.pt,google.ro,google.rs,google.ru,google.se,google.sk##AMP-AD
 13xsw.com,1dm9.cc,1qxs.com,295yhw.com,58xs.io,adm11.com,biquge77.net,cbh1.cc,cbh2.cc,cbh3.cc,cbh5.cc,cdm7.cc,dm789.com,dongmandaquan.vip,drmh2.com,fcdem.cc,fcdm77.cc,fcfan.cc,fcmv.cc,fofo11.com,fofo22.com,hahays.com,hjtv.cc,hjtv2.cc,hjw1.cc,hjw2.cc,huaduzy.org,ifana.buzz,ifana.cc,ifana.com,ifana.live,ifana.xyz,judywatt.com,koweer.com,lxqzh.cc,mjtt1.cc,nnyy.pro,ore-sama.net,renqixiaoshuo.net,shenma.cc,shenma4.cc,smxiaoshuo.net,speechhearing.net,wedm3.com,wokanxi.com,wumtt.org,xcmv.cc,xddxsw.app,xddxsw.com,xddxsw.net,xl01.com.de,xl02.com.de,xl03.com.de,xl05.com.de,xlys.ltd.ua,xlys.me,xlys02.com,xlys03.com,xlys05.com,yh-dm.com,yhdm28.com,yhta.cc,yhta.com,yhtg.cc,yhtg.live,yinghua.im,yinghuadm.cn,yinghuadongman.one,zhenbuka.cc##+js(acis, Date, Date.parse(new Date())
@@ -96039,6 +96406,7 @@ google.ae,google.at,google.be,google.bg,google.by,google.ca,google.ch,google.cl,
 google.ac,google.ae,google.at,google.be,google.bg,google.by,google.ca,google.ch,google.cl,google.co.id,google.co.il,google.co.in,google.co.jp,google.co.ke,google.co.kr,google.co.nz,google.co.th,google.co.uk,google.co.ve,google.co.za,google.com,google.com.ar,google.com.au,google.com.br,google.com.co,google.com.ec,google.com.eg,google.com.hk,google.com.mx,google.com.my,google.com.pe,google.com.ph,google.com.pk,google.com.py,google.com.sa,google.com.sg,google.com.tr,google.com.tw,google.com.ua,google.com.uy,google.com.vn,google.cz,google.de,google.dk,google.dz,google.ee,google.es,google.fi,google.fr,google.gr,google.hr,google.hu,google.ie,google.it,google.lt,google.lv,google.nl,google.no,google.pl,google.pt,google.ro,google.rs,google.ru,google.se,google.sk##div#main > div.D1fz0e
 google.ac,google.ae,google.at,google.be,google.bg,google.by,google.ca,google.ch,google.cl,google.co.id,google.co.il,google.co.in,google.co.jp,google.co.ke,google.co.kr,google.co.nz,google.co.th,google.co.uk,google.co.ve,google.co.za,google.com,google.com.ar,google.com.au,google.com.br,google.com.co,google.com.ec,google.com.eg,google.com.hk,google.com.mx,google.com.my,google.com.pe,google.com.ph,google.com.pk,google.com.py,google.com.sa,google.com.sg,google.com.tr,google.com.tw,google.com.ua,google.com.uy,google.com.vn,google.cz,google.de,google.dk,google.dz,google.ee,google.es,google.fi,google.fr,google.gr,google.hr,google.hu,google.ie,google.it,google.lt,google.lv,google.nl,google.no,google.pl,google.pt,google.ro,google.rs,google.ru,google.se,google.sk##div[aria-label="Ads"]
 google.ac,google.ae,google.at,google.be,google.bg,google.by,google.ca,google.ch,google.cl,google.co.id,google.co.il,google.co.in,google.co.jp,google.co.ke,google.co.kr,google.co.nz,google.co.th,google.co.uk,google.co.ve,google.co.za,google.com,google.com.ar,google.com.au,google.com.br,google.com.co,google.com.ec,google.com.eg,google.com.hk,google.com.mx,google.com.my,google.com.pe,google.com.ph,google.com.pk,google.com.py,google.com.sa,google.com.sg,google.com.tr,google.com.tw,google.com.ua,google.com.uy,google.com.vn,google.cz,google.de,google.dk,google.dz,google.ee,google.es,google.fi,google.fr,google.gr,google.hr,google.hu,google.ie,google.it,google.lt,google.lv,google.nl,google.no,google.pl,google.pt,google.ro,google.rs,google.ru,google.se,google.sk##.commercial-unit-mobile-bottom
+8se.me,99mh.men,99xmh.top,crxs.me,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.top,htmanga2.top,htmanga3.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.top,ssmh02.top,wn01.cc,wn01.cfd,wn01.ru,wn01.uk,wn02.cc,wn02.cfd,wn02.ru,wn02.uk,wn03.cc,wn03.cfd,wn03.ru,wn03.uk,wn04.cc,wn04.ru,wn04.uk,wn05.cfd,wn05.uk,wn07.cfd,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop,xbookcn.org,xchina-cn.com,xchina.blog,xchina.co,xchina.com,xchina.fit,xchina.fun,xchina.ink,xchina.site,xchina.store,xchina.tv,xchina001.com,xchina001.site,xchina002.com,xchina002.comxchina.fun,xchina002.site,xchina003.com,xchina003.site#@#.ads
 google.ac,google.ae,google.at,google.be,google.bg,google.by,google.ca,google.ch,google.cl,google.co.id,google.co.il,google.co.in,google.co.jp,google.co.ke,google.co.kr,google.co.nz,google.co.th,google.co.uk,google.co.ve,google.co.za,google.com,google.com.ar,google.com.au,google.com.br,google.com.co,google.com.ec,google.com.eg,google.com.hk,google.com.mx,google.com.my,google.com.pe,google.com.ph,google.com.pk,google.com.py,google.com.sa,google.com.sg,google.com.tr,google.com.tw,google.com.ua,google.com.uy,google.com.vn,google.cz,google.de,google.dk,google.dz,google.ee,google.es,google.fi,google.fr,google.gr,google.hr,google.hu,google.ie,google.it,google.lt,google.lv,google.nl,google.no,google.pl,google.pt,google.ro,google.rs,google.ru,google.se,google.sk##div[jstcache] > a[href^="/aclk?"]
 3movs.com,3movs.xxx,3prn.com,alexandriagazette.com,arlingtonconnection.com,bravotube.net,burkeconnection.com,camhub.tv,camvideos.tv,centre-view.com,cluset.com,coincost.net,connection-sports.com,deviants.com,dixyporn.com,fairfaxconnection.com,fairfaxstationconnection.com,familyporn.tv,feetporno.com,fetishshrine.com,forum.xda-developers.com,freehardcore.com,gaygo.tv,greatfallsconnection.com,hdzog.com,hello.porn,herndonconnection.com,katestube.com,litecoin-faucet.com,max.porn,mcleanconnection.com,momvids.com,motherporno.com,mountvernongazette.com,moviesand.com,phonearena.com,pornbimbo.com,pornicom.com,pornomovies.com,pornsexxxer.com,potomacalmanac.com,ratedgross.com,reston-connection.com,sextaped.com,sleazyneasy.com,springfieldconnection.com,videocelebs.net,viennaconnection.com,vjav.com##.spot
 google.ac,google.ae,google.at,google.be,google.bg,google.by,google.ca,google.ch,google.cl,google.co.id,google.co.il,google.co.in,google.co.jp,google.co.ke,google.co.kr,google.co.nz,google.co.th,google.co.uk,google.co.ve,google.co.za,google.com,google.com.ar,google.com.au,google.com.br,google.com.co,google.com.ec,google.com.eg,google.com.hk,google.com.mx,google.com.my,google.com.pe,google.com.ph,google.com.pk,google.com.py,google.com.sa,google.com.sg,google.com.tr,google.com.tw,google.com.ua,google.com.uy,google.com.vn,google.cz,google.de,google.dk,google.dz,google.ee,google.es,google.fi,google.fr,google.gr,google.hr,google.hu,google.ie,google.it,google.lt,google.lv,google.nl,google.no,google.pl,google.pt,google.ro,google.rs,google.ru,google.se,google.sk##.commercial-unit-mobile-top > .v7hl4d
@@ -96092,60 +96460,60 @@ ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yand
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.b-page__footer + div.Root_inited
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.SearchBlock:has(> div.DirectStripe)
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##[class^="Justifier"][class*="Incut"]
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@##ad
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.ad
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.search-list-view__advert-offer-banner
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##a[href^="https://yandex.ru/an/count/"]
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@##ads
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.pcgg
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.ImagesTouchViewer-Card_behavioralDirect
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.RMss1
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.adbox
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.gg430
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.justifier__incut.incut_position_vertical
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@##adsbox
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.a_xsfl
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.adsbox
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.ctm_ad
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.ff-ads
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.pcd_ad
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.images-viewer-content2__behavioral-direct
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.ad-site
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.hlol_ad
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.a_ssk_cn
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.down_btn
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.Btn-Fixed
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@##google-ads
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.google-ads
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.orbui-post
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##[class*="images-viewer-content2__rim-direct-"]
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.index-wz-ad
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top###loading-layer
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.download_btn
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.ImagesTouchViewer-DirectSkeleton.SimpleSkeleton
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.ad_content_mask
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#[class*="adbox"]
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.Text-Advertising
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.images-viewer-content2__rim-direct-incut.react-component
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.search-snippet-view:has(span.search-advert-badge__advert)
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.react-component_js_inited > [class^="m"][class$="_filled"]
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top#@#.Flagrow-Ads-under-header
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.serp-list__items > div.block-search > .block-search__content
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##li[class*="_card"]:has(a[href^="https://yabs.yandex.ru/count/"])
 015.by,0312.ua,032.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,04141.com.ua,0432.ua,04563.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,0462.ua,0472.ua,048.ua,04868.com.ua,0512.com.ua,05136.com.ua,05161.com.ua,0522.ua,0532.ua,05366.com.ua,0542.ua,05447.com.ua,0552.ua,056.ua,0564.ua,0566.com.ua,0569.com.ua,057.ua,061.ua,06153.com.ua,0619.com.ua,0623.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,0629.com.ua,0642.ua,06452.com.ua,0652.ua,0692.ua,1rnd.ru,3652.ru,3654.ru,3849.com.ua,44.ua,4594.com.ua,5692.com.ua,62.ua,6262.com.ua,6264.com.ua,65.media,7232.kz,8422city.ru,anapa.life,angarsk38.ru,bazhopol.ru,city01.am,city41.ru,comores24.com,go01.ru,go11.kz,go212.by,go216.by,go26.ru,go31.ru,go61.ru,go7812.ru,godublin.info,golondon.info,goriga.info,gorod3466.ru,gorodarmavir.ru,goroddomodedovo.ru,goshymkent.kz,inaktau.kz,inalmaty.kz,inastana.kz,inatyrau.kz,infolyubertsy.ru,inform69.ru,vilniuje.info,yocity12.ru##.bung-container
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##li[class*="_card"]:has(a[href^="https://yandex.com/search/_crpd/"])
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@##ad
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.ad
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.infinity-zen__content div.feed-item:has(div[data-statlog="directfeed.title"])
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top###download-area:style(display: block !important;)
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@##ads
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.pcgg
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.RMss1
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.adbox
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.gg430
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@##adsbox
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.a_xsfl
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.adsbox
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.ctm_ad
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.ff-ads
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.pcd_ad
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##body > div.serp_js_inited.main .serp-list > .serp-item:has(span.organic__advLabel)
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.ad-site
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.hlol_ad
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.a_ssk_cn
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.down_btn
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.Btn-Fixed
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@##google-ads
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.google-ads
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.orbui-post
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.index-wz-ad
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop###loading-layer
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.download_btn
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##.serp-list__items > div.block-search:has(> div.block-search__content > div[id^="Direct"])
 100ec.cn,1905.com,22vd.com,2345.cn,234fang.com,3gsc.com.cn,52youpiao.com,72g.com,8se.me,acg.bz,acgbenzi.com,baike.com,bbs-mychat.com,cdyee.com,ce.cn,chinaqking.com,chinatimes.com,chinatruck.org,chinaz.com,cnforex.com,cnsoftnews.com,codepub.com,cq.xinhuanet.com,cxryun.cn,dav01.com,discuss.com.hk,djwma.com,dmzj.com,dmzj1.com,dngz.net,douban.com,dzwww.com,eastday.com,fengniao.com,focus.cn,fx112.com,gongkong.com,guozaoke.com,henan100.com,honglingjin.co.uk,house.jschina.com.cn,iciba.com,ifeng.com,ipeen.com.tw,isharebest.com,itavcn.com,jojf.cn,jrj.com.cn,knews.com.tw,kumi.cn,landiannews.com,lawtv.com.cn,lieyunwang.com,lncn.org,loveshang.com,ltn.com.tw,luo8.com,maxpda.com,mm111.net,moxing.net,mvcat.com,ncdiy.com,neotv.com.cn,newsmth.net,njdaily.cn,panda985.com,pc0359.cn,people.com.cn,pharmnet.com.cn,pixnet.net,pptv.com,ptbus.com,qncye.com,qqdsw8.cn,shiyrj.top,sogou.com,sozi.cn,toolfk.com,tv.sohu.com,u-car.com.tw,weather.com.cn,xianbao.fun,yalishi.com,yawin.cn,yb983.com,ydss.cn,yesky.com,yiche.com,yqxxs.com,zhihu.com,ziyuanyo.com##.ad
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top##a[href][target="_blank"] > img[src^="//t4"][src*="/data/t/"]
-99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top##[onclick="directDownload()"]:style(display: block !important;)
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.ad_content_mask
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#[class*="adbox"]
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.Text-Advertising
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##body[class*="news_phone"] div.news-container > span > div > div.unit:has(> div.turbo-advert__item)
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop#@#.Flagrow-Ads-under-header
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##div[class$="-SnippetsFeed"] > div[class] + div[class$="Block"]:has(> div[class$="-BlockInner"] > div.DirectStripe)
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop###download-area:style(display: block !important;)
 google.ac,google.ae,google.at,google.be,google.bg,google.by,google.ca,google.ch,google.cl,google.co.id,google.co.il,google.co.in,google.co.jp,google.co.ke,google.co.kr,google.co.nz,google.co.th,google.co.uk,google.co.ve,google.co.za,google.com,google.com.ar,google.com.au,google.com.br,google.com.co,google.com.ec,google.com.eg,google.com.hk,google.com.mx,google.com.my,google.com.pe,google.com.ph,google.com.pk,google.com.py,google.com.sa,google.com.sg,google.com.tr,google.com.tw,google.com.ua,google.com.uy,google.com.vn,google.cz,google.de,google.dk,google.dz,google.ee,google.es,google.fi,google.fr,google.gr,google.hr,google.hu,google.ie,google.it,google.lt,google.lv,google.nl,google.no,google.pl,google.pt,google.ro,google.rs,google.ru,google.se,google.sk##div.MjjYud:has(a[href*="%E2%9D%A4%EF%B8%8F%E2%80%8D"]),div.MjjYud:has(a[href*="%E2%9A%BD"]),div.MjjYud:has(a[href*="%E2%98%80%EF%B8%8F"]),div.MjjYud:has(a[href*="%E2%9C%94%EF%B8%8F"]),div.MjjYud:has(a[href*="%E2%9C%85%EF%B8%8F"]),div.MjjYud:has(a[href*="%E2%AD%90"]),div.MjjYud:has(a[href*="%E3%8A%99%EF%B8%8F"])
 laowanggb.cc,laowanggb.top,laowanggu.cc,laowanggu.top,laowangpv.cc,laowangpv.top,laowangpz.cc,laowangpz.top,laowangru.cc,laowangru.top,laowangso.cc,laowangso.top,laowangun.cc,laowangun.top,laowanguo.cc,laowanguo.top,laowangux.cc,laowangux.top,laowangvc.cc,laowangvc.top,laowangvz.cc,laowangvz.top,laowangzo.cc,laowangzo.top,wuqiangu.cc,wuqiangu.top,wuqianpv.cc,wuqianpv.top,wuqianpz.cc,wuqianpz.top,wuqianru.cc,wuqianru.top,wuqiantc.cc,wuqiantc.top,wuqianto.cc,wuqianto.top,wuqiantu.cc,wuqiantu.top,wuqiantv.cc,wuqiantv.top,wuqiantx.cc,wuqiantx.top,wuqiantz.cc,wuqiantz.top,wuqianux.cc,wuqianux.top,wuqianvc.cc,wuqianvc.top,wuqianvz.cc,wuqianvz.top,wuqianzo.cc,wuqianzo.top,xiongmaogb.cc,xiongmaogb.top,xiongmaogu.cc,xiongmaogu.top,xiongmaopv.cc,xiongmaopv.top,xiongmaopz.cc,xiongmaopz.top,xiongmaoru.cc,xiongmaoru.top,xiongmaoso.cc,xiongmaoso.top,xiongmaoto.cc,xiongmaoto.top,xiongmaoun.cc,xiongmaoun.top,xiongmaouo.cc,xiongmaouo.top,xiongmaoux.cc,xiongmaoux.top,xiongmaovc.cc,xiongmaovc.top,xiongmaovz.cc,xiongmaovz.top,xiongmaozo.cc,xiongmaozo.top###detail-ad-recommend-panel
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##div[class^="serp-list"] > div.serp-item:has(> div[data-bem*="organic"] > div[class^="VanillaReact"] > a[href][data-event-required])
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop##a[href][target="_blank"] > img[src^="//t4"][src*="/data/t/"]
+99mh.men,99xmh.top,hentaicomic.ru,hm15.lol,hm16.lol,hm17.lol,hm18.lol,hm19.lol,htcomic.top,htmanga.cfd,htmanga.lol,htmanga.shop,htmanga.top,htmanga01.cfd,htmanga01.lol,htmanga01.shop,htmanga011.top,htmanga01365.top,htmanga02.cfd,htmanga02.lol,htmanga02.shop,htmanga021.top,htmanga02365.top,htmanga1.top,htmanga2.top,htmanga3.top,htmanga365.top,htmanga4.top,htmanga5.top,pagewn.shop,ssmh01.cfd,ssmh01.lol,ssmh01.shop,ssmh01.top,ssmh011.top,ssmh01365.top,ssmh02.cfd,ssmh02.lol,ssmh02.shop,ssmh02.top,ssmh021.top,ssmh02365.top,wn01.cc,wn01.cfd,wn01.lol,wn01.ru,wn01.shop,wn01.uk,wn011.top,wn01365.top,wn02.cc,wn02.cfd,wn02.lol,wn02.ru,wn02.shop,wn02.uk,wn021.top,wn02365.top,wn03.cc,wn03.cfd,wn03.ru,wn03.shop,wn03.uk,wn04.cc,wn04.cfd,wn04.ru,wn04.shop,wn04.uk,wn05.cfd,wn05.shop,wn05.uk,wn06.cfd,wn06.shop,wn07.cfd,wn07.shop,wnacg.com,wnacg.men,wnacg.one,wnacg.ru,wnacg.top,wnacg.vip,wnacg01.cc,wnacg01.ru,wnacg02.cc,wnacg02.ru,wnacg03.cc,wnacg03.ru,wnacg04.cc,wnacg04.ru,wnacg365.one,wnacg365.top,wncomic.shop,wngallery.shop##[onclick="directDownload()"]:style(display: block !important;)
 18porn.sex,300.porn,4kporn.xxx,4kporno.xxx,alphaporno.com,amateur8.com,andrewlock.net,anyporn.com,area51.porn,bigtitslust.com,cambro.*,cambro.company,cambro.io,cambro.wtf,camclips.tv,camwhores.tv,centos.org,crazyporn.xxx,domainincite.com,eachporn.com,europages.co.uk,fapster.xxx,fontyukle.net,fpo.xxx,freeporn8.com,freepornvideos.xxx,freesexvideos.xxx,fullhd.to,fullvideos.to,gamingcloud.com,gettubetv.com,grahamcluley.com,hairyerotica.com,hdporn.gg,heavyfetish.com,hentai-moon.com,heroero.com,ijr.com,its.porn,izlesimdiporno.com,kpbs.org,lesbian8.com,lolhentai.net,magnetfox.com,manutd.com,maturetubehere.com,omg.porn,pervertslut.com,phillyvoice.com,phish.report,pornbrb.com,pornchimp.com,porner.xxx,pornfapr.com,porngem.com,porno90.online,porntop.com,porntrex.video,pornxpert.com,scatkings.com,sexpornimages.com,sexvid.xxx,sexwebvideo.com,shemalesin.com,sortporn.com,speedcafe.com,swiftbysundell.com,thefederalistpapers.org,thegatewaypundit.com,thothub.to,txxx.porn,ufile.io,uiporn.com,vikiporn.com,watchmyexgf.net,westernjournal.com,wnd.com,wowxxx.to,xhamster.com,zedporn.com##.sponsor
 laowanggb.cc,laowanggb.top,laowanggu.cc,laowanggu.top,laowangpv.cc,laowangpv.top,laowangpz.cc,laowangpz.top,laowangru.cc,laowangru.top,laowangso.cc,laowangso.top,laowangun.cc,laowangun.top,laowanguo.cc,laowanguo.top,laowangux.cc,laowangux.top,laowangvc.cc,laowangvc.top,laowangvz.cc,laowangvz.top,laowangzo.cc,laowangzo.top,wuqiangu.cc,wuqiangu.top,wuqianpv.cc,wuqianpv.top,wuqianpz.cc,wuqianpz.top,wuqianru.cc,wuqianru.top,wuqiantc.cc,wuqiantc.top,wuqianto.cc,wuqianto.top,wuqiantu.cc,wuqiantu.top,wuqiantv.cc,wuqiantv.top,wuqiantx.cc,wuqiantx.top,wuqiantz.cc,wuqiantz.top,wuqianux.cc,wuqianux.top,wuqianvc.cc,wuqianvc.top,wuqianvz.cc,wuqianvz.top,wuqianzo.cc,wuqianzo.top,xiongmaogb.cc,xiongmaogb.top,xiongmaogu.cc,xiongmaogu.top,xiongmaopv.cc,xiongmaopv.top,xiongmaopz.cc,xiongmaopz.top,xiongmaoru.cc,xiongmaoru.top,xiongmaoso.cc,xiongmaoso.top,xiongmaoto.cc,xiongmaoto.top,xiongmaoun.cc,xiongmaoun.top,xiongmaouo.cc,xiongmaouo.top,xiongmaoux.cc,xiongmaoux.top,xiongmaovc.cc,xiongmaovc.top,xiongmaovz.cc,xiongmaovz.top,xiongmaozo.cc,xiongmaozo.top##.panel-default:has(a[href^="https://"])
 ya.ru,yandex.ac,yandex.ad,yandex.ae,yandex.al,yandex.am,yandex.as,yandex.at,yandex.az,yandex.ba,yandex.be,yandex.bf,yandex.bg,yandex.bi,yandex.bj,yandex.bs,yandex.bt,yandex.by,yandex.ca,yandex.cat,yandex.cd,yandex.cf,yandex.cg,yandex.ch,yandex.ci,yandex.cl,yandex.cm,yandex.co.il,yandex.com,yandex.com.af,yandex.com.ag,yandex.com.ai,yandex.com.am,yandex.com.ar,yandex.com.au,yandex.com.bd,yandex.com.bh,yandex.com.bn,yandex.com.bo,yandex.com.br,yandex.com.by,yandex.com.bz,yandex.com.co,yandex.com.com,yandex.com.cu,yandex.com.cy,yandex.com.do,yandex.com.ec,yandex.com.eg,yandex.com.et,yandex.com.eu,yandex.com.fj,yandex.com.fr,yandex.com.gh,yandex.com.gi,yandex.com.gt,yandex.com.hk,yandex.com.jm,yandex.com.jo,yandex.com.kh,yandex.com.kw,yandex.com.kz,yandex.com.lb,yandex.com.net,yandex.com.ru,yandex.com.tr,yandex.com.ua,yandex.com.uz,yandex.eu,yandex.fr,yandex.kz,yandex.md,yandex.net,yandex.ru,yandex.tj,yandex.tm,yandex.tr,yandex.ua,yandex.uz##div[class^="serp-list"] > div.serp-item:has(> div[data-bem*="organic"] > div.Organic-Columns > div.Organic-Column > a[href][data-event-required])
